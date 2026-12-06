@@ -1,379 +1,427 @@
 {
-  "ts": "2026-12-06 06:03:26",
+  "ts": "2026-12-06 15:52:54",
   "tickers": {
     "NVDA": [
       {
-        "user": "MasterZhou",
-        "body": "$NVDA  At this price few risk .....\n200 after Feb 27 and q1 ....",
-        "created_at": "2026-12-06T06:03:12Z",
-        "sentiment": ""
+        "user": "YourDay",
+        "body": "$NVDA seems like it may go to two digits on Monday. Scary",
+        "created_at": "2026-12-06T15:52:26Z",
+        "sentiment": "Bearish"
       },
       {
-        "user": "JerryCharlesthethird",
-        "body": "$NVDA stay.\n\nhttps://youtu.be/f-Tsk-cPXxI?is=J_MMhy2xYJEi2GgE",
-        "created_at": "2026-12-06T05:59:49Z",
+        "user": "Cloudchowdur",
+        "body": "$NVDA open the god damn market",
+        "created_at": "2026-12-06T15:52:24Z",
         "sentiment": "Bullish"
       },
       {
-        "user": "Stonksgoup11",
-        "body": "$NVDA loaded shorts are gonna be cooked Monday",
-        "created_at": "2026-12-06T05:55:57Z",
+        "user": "stonksfcuk",
+        "body": "$NVDA $QQQ $SPY in your dreams 😂",
+        "created_at": "2026-12-06T15:51:33Z",
+        "sentiment": ""
+      },
+      {
+        "user": "2026Bear",
+        "body": "$QQQ $SPY $NVDA",
+        "created_at": "2026-12-06T15:51:20Z",
+        "sentiment": "Bearish"
+      },
+      {
+        "user": "DD_First",
+        "body": "$NVDA   No Criminal Allegations Against NVIDIA. Appearing on ABC’s &quot;This Week&quot; today, U.S. Attorney General Todd Blanche confirmed that the Justice Department has active inquiries involving NVIDIA and CEO Jensen Huang, but emphasized they are &quot;not because of potential crimes they&#39;",
+        "created_at": "2026-12-06T15:51:09Z",
+        "sentiment": ""
+      },
+      {
+        "user": "AbraHamburger",
+        "body": "$NVDA Lol",
+        "created_at": "2026-12-06T15:50:54Z",
+        "sentiment": "Bearish"
+      },
+      {
+        "user": "phantomtrade487",
+        "body": "$QQQ $NVDA $SPY  \n \n \nSPY up 1% \nQQQ up 0.66% \nNVDA up 6.21% during weekend markets",
+        "created_at": "2026-12-06T15:50:42Z",
         "sentiment": "Bullish"
       },
       {
-        "user": "JerryCharlesthethird",
-        "body": "$NVDA I will say it again, Executive Branch of the US Gov carries the stick, period.\n\nSo… it was a good try.. regurgitating all of the click bait you succumb to on mainstream media.",
-        "created_at": "2026-12-06T05:55:01Z",
+        "user": "Jim1984",
+        "body": "$NVDA i hope monday is super fking red, im loading more calls than I should Monday. I got a feeling a real good feeling",
+        "created_at": "2026-12-06T15:50:28Z",
         "sentiment": "Bullish"
       },
       {
-        "user": "openclassaction2",
-        "body": "$PLTR is falling because of fears that AI budgets get cut first when the trade cracks, government and enterprise contracts were supposed to be the sticky part. \n \n(But Palantir was pitched as the name that wins even if the model companies lose, the picks and shovels for decisions, not chatbots.) \n \n",
-        "created_at": "2026-12-06T05:53:04Z",
+        "user": "PrettyDeity",
+        "body": "$NVDA where will this be 1, 3, and 5 years from today?  Share price is what I mean.",
+        "created_at": "2026-12-06T15:50:18Z",
         "sentiment": ""
       },
       {
-        "user": "President_Dwayne_Camacho",
-        "body": "$NVDA Claude told me all I need to know about the nature of the delay.",
-        "created_at": "2026-12-06T05:52:57Z",
-        "sentiment": ""
-      },
-      {
-        "user": "Buytheripsellthedipest",
-        "body": "$NVDA 😁👋",
-        "created_at": "2026-12-06T05:52:25Z",
-        "sentiment": "Bullish"
-      },
-      {
-        "user": "openclassaction2",
-        "body": "$MSFT is falling because of fears that Copilot revenue cannot carry the capex bill, the AI add on was supposed to print money inside every Office seat. \n \n(But Microsoft was supposed to be the safe AI name, real cash flow, real customers, not a startup story.) \n \nAnthropic jumps 4.1 percent on the s",
-        "created_at": "2026-12-06T05:50:35Z",
-        "sentiment": ""
-      },
-      {
-        "user": "mikesterz7",
-        "body": "$NVDA \n\nDan Ives remains optimistic about Nvidia&#39;s longer-term prospects, pointing to strong demand in the U.S. market.\n\n&quot;If you order a chip today in the US, you can&#39;t get an Nvidia chip till the end of 2028,&quot; he said, adding that demand and supply are roughly &quot;10 to one.&quo",
-        "created_at": "2026-12-06T05:47:54Z",
-        "sentiment": ""
-      },
-      {
-        "user": "sonnydelite",
-        "body": "$NVDA starting January.  2 years of endless democrat congress hearings. The market is fucked and everyone is selling. The best thing to buy are Trump stocks as he will milk it and pardon his friends and family.",
-        "created_at": "2026-12-06T05:47:06Z",
+        "user": "DD_First",
+        "body": "$NVDA Urgent Sunday Filings. Major server manufacturers ASUSTeK and Compal issued material information filings in Taiwan today denying foreign media reports that NVIDIA instructed partners to suspend shipments of advanced AI servers \n \n$250",
+        "created_at": "2026-12-06T15:49:52Z",
         "sentiment": ""
       }
     ],
     "TSLA": [
       {
-        "user": "openclassaction2",
-        "body": "$TSLA is falling because of fears that the AI and robotaxi story needs more time and more money, the car business was supposed to fund the future. \n \n(But Tesla bulls spent years saying do not value it like a car company, value it like an AI company.) \n \nFine. Then it falls like an AI company, on Op",
-        "created_at": "2026-12-06T05:54:10Z",
-        "sentiment": ""
-      },
-      {
-        "user": "thecallgirl",
-        "body": "$TSLA https://www.bbc.com/news/articles/cwp836l8n1jgo\n\nHow any of you can actually invest in anything this man touches is beyond me! All money isnt good money!",
-        "created_at": "2026-12-06T05:29:58Z",
-        "sentiment": ""
-      },
-      {
-        "user": "openclassaction2",
-        "body": "$TSLA is falling because of fears that risk is dead, growth multiples compress and a weak jobs print, payrolls down 6,000 in November, kills big ticket demand. It was down about 3.32 percent in the coverage. (But Tesla does not book OpenAI revenue, it sells cars and energy, and weak jobs used to mea",
-        "created_at": "2026-12-06T04:57:35Z",
-        "sentiment": ""
-      },
-      {
-        "user": "CRJR",
-        "body": "$TSLA any merger news Monday?? Will see $500+ NEXT week",
-        "created_at": "2026-12-06T04:34:07Z",
-        "sentiment": ""
-      },
-      {
-        "user": "spacechimp",
-        "body": "$TSLA",
-        "created_at": "2026-12-06T04:33:20Z",
-        "sentiment": ""
-      },
-      {
-        "user": "bobbyknowsbest",
-        "body": "$TSLA power wall battery unit is good but $ENPH  IQ batter 10 c is also good. If rates come down i think solar will pop",
-        "created_at": "2026-12-06T04:29:41Z",
-        "sentiment": ""
-      },
-      {
-        "user": "BullishAaFf",
-        "body": "$FFAI $NIO $RIVN $LCID $TSLA  \n🚀🔥🌟🌠🚀  \nhttps://youtube.com/shorts/G5Fb049D4_4?is=wzSOafSgbvdu5A3n",
-        "created_at": "2026-12-06T04:25:05Z",
+        "user": "QuantQNT",
+        "body": "$BTC.X Elon musk is buying bitcoin 100000%\n\nAll in now\n\n$TSLA $SPCX \n\nBitcoin is EXTREMELY safe.  \n\nBitcoin&#39;s keyspace is about 10^77.\nEvery miner on Earth combined does roughly 10^21 hashes a second. Aim all of it at one key and you wait 10^48 years. The universe is 10^10 years old.\n\nThe best k",
+        "created_at": "2026-12-06T15:44:24Z",
         "sentiment": "Bullish"
       },
       {
-        "user": "YNK",
-        "body": "$DJT $TSLA $SPCX \nI&#39;m thinking the Chinese didn&#39;t have to waste any Spies getting Elon to Trade US Secrets for $$. Built the Tesla Giga Factory during Trump&#39;s First &quot;China is the Enemy&quot; Trade War, and built the Tesla Giga Battery Factory at the beginning of Trump&#39;s Second &",
-        "created_at": "2026-12-06T03:42:31Z",
+        "user": "Winter_Haydn",
+        "body": "$SPCX $TSLA  \n \nThis is the man that the world considers #1.  \n \nAnd he hates you all. lol  \n \nHe literally thinks we&#39;re NPCs.  \n \n*or, at least, that&#39;s his excuse for being a POS.  \n \n(Oh yeah, and he&#39;s lying non-stop to you. But you don&#39;t care.) \n \nhttps://www.youtube.com/watch?v=s",
+        "created_at": "2026-12-06T15:42:45Z",
+        "sentiment": ""
+      },
+      {
+        "user": "AFONSOEV_",
+        "body": "Tesla, Waymo and Zoox Get Path to Driverless Airport Rides in California — EV $TSLA $GOOG $AMZN https://eletric-vehicles.com/zoox/tesla-waymo-and-zoox-get-path-to-driverless-airport-rides-in-california/",
+        "created_at": "2026-12-06T15:37:54Z",
+        "sentiment": ""
+      },
+      {
+        "user": "_StockDoc_",
+        "body": "$BTC.X $ETH.X $QQQ  \n \nReading these boards this morning you would think that shitcoins were up 50% this year and not down 50% in the last year.   \n \nWonder how much Bitcoin $TSLA and $SPCX have on the books and might have freaked Elon out a little.",
+        "created_at": "2026-12-06T15:36:40Z",
+        "sentiment": ""
+      },
+      {
+        "user": "Cpstrag",
+        "body": "$TSLA going back up...just hold no merger before summer...if at all but terrific press .buy buy buy both!✈️🌌💋",
+        "created_at": "2026-12-06T15:14:39Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "positiveenergizer",
+        "body": "SUNDAY RESET WINS MONDAY. 🔥 \n \nSunday is where Monday is won. Mark your levels tonight, build your watchlist, walk into the open with a plan. \n \n$TSLA beat: first Cybercabs to customers this month, Robotaxi zero injuries so far, Vegas and Arizona next. \n \nNever guess again. \nFull breakdown on YouTub",
+        "created_at": "2026-12-06T15:13:02Z",
+        "sentiment": ""
+      },
+      {
+        "user": "Noonhype88",
+        "body": "$BTC.X Imagine buying bitcoin cause Musk said it’s safe because $TSLA owns 12,000 lmao.",
+        "created_at": "2026-12-06T15:03:50Z",
         "sentiment": "Bearish"
       },
       {
-        "user": "bullsbearsrtds",
-        "body": "$NVDA $QQQ $SPCX $SPY $TSLA common theme, corrupt democrats \n\nif jensen didn’t support trump, he would be fine.  nobody would have noticed",
-        "created_at": "2026-12-06T03:33:48Z",
+        "user": "Balancedperspective",
+        "body": "$TSLA q4 losses ahead….",
+        "created_at": "2026-12-06T14:44:50Z",
         "sentiment": ""
       },
       {
-        "user": "JDRebel",
-        "body": "$TSLA $SPCX",
-        "created_at": "2026-12-06T03:32:36Z",
-        "sentiment": "Bullish"
+        "user": "Shasho",
+        "body": "$ORCL IS THIS ANOTHER MADOFF STORY?\n\nBREAKING: Larry Ellison and other Oracle (ORCL) executives inflated the tech giant’s stock with hype about its AI data center build-out while some of them, including top Ellison lieutenant Safra Catz, sold shares worth billions, according to a lawsuit unsealed Fr",
+        "created_at": "2026-12-06T14:43:33Z",
+        "sentiment": "Bearish"
+      },
+      {
+        "user": "BigBreakingWire",
+        "body": "Nasdaq to Launch 23-Hour Trading, Five Days a Week, Starting December 6  \n\nExtended trading hours: Nasdaq is set to launch its overnight trading mechanism at 9 PM ET on December 6... https://bigbreakingwire.in/bbw-live-news-blog-today/?lb_update=5932 \n\n$SPY $QQQ $NVDA $SPCX $TSLA",
+        "created_at": "2026-12-06T14:41:28Z",
+        "sentiment": ""
       }
     ],
     "AAPL": [
       {
-        "user": "Andrewfritzen01",
-        "body": "$AAPL Christmas sales will show how low we can go here.",
-        "created_at": "2026-12-06T04:49:04Z",
+        "user": "TheStockTraderHub",
+        "body": "$AAPL Apple has discussed building an App Store for AI agents, per Bloomberg 🍎 \n \nIdea is an app&#39;s AI agent would install right along with the app, so Apple keeps its App Store model in the AI era \n \nStill just internal talks for now",
+        "created_at": "2026-12-06T15:38:48Z",
         "sentiment": ""
       },
       {
-        "user": "dcos",
-        "body": "$AAPL closed below $345 it’s TOAST",
-        "created_at": "2026-12-06T04:14:45Z",
+        "user": "HighLine",
+        "body": "@TopTierNewswire “this stock”  was $AAPL did you read the article? 🤣",
+        "created_at": "2026-12-06T15:16:10Z",
+        "sentiment": ""
+      },
+      {
+        "user": "sethmarcus",
+        "body": "Sell when  $SPY  is 5% from ATH or... \n \nBuy and Hold when S&amp;P 500 is -5% from ATH. \n \nTrend following strategies dont quantify opportunity cost and therefore don&#39;t inform about absolute underperformance, but this study does.  \n \nBuy N&#39; Hold is Boring N&#39; Beautiful. Buffet wasn&#39;t ",
+        "created_at": "2026-12-06T14:41:01Z",
+        "sentiment": ""
+      },
+      {
+        "user": "DidYouReadThis",
+        "body": "#Rate #Survey #Dec. 2026 and #Jan 2027, #comment if different #guess? Also #Icymi #Congrats #OutlookTherapeutics on FDA approval July 2026 for bevacizumab for wet age related macular degeneration! #investing #healthcare #eyecare $QQQ $MSFT $BRK.B $AAPL",
+        "created_at": "2026-12-06T14:27:15Z",
+        "sentiment": ""
+      },
+      {
+        "user": "openclassaction2",
+        "body": "$AAPL is falling because of fears that AI features are not enough to drive the upgrade cycle everyone priced in. (But Apple was the careful one, late to spend, light on capex, cash rich) Careful was the bull case last month, left behind is the bear case this month, same balance sheet. The S&amp;P 50",
+        "created_at": "2026-12-06T13:50:27Z",
+        "sentiment": ""
+      },
+      {
+        "user": "Laynester",
+        "body": "$AAPL 8 things WRONG on the [AAPL] long term chart. \n \n1. Sector is tanking. \n2. Price action now going south. \n3. Volume and RSI sinking. \n4. Money Flow not flowing. \n5. Elliott Waves bye bye. \n6. MACD says no mas. \n7. Aroon is starting the long decline. \n8. Stoch (not shown) at the very TOP bendin",
+        "created_at": "2026-12-06T13:41:08Z",
         "sentiment": "Bearish"
       },
       {
-        "user": "mikesterz7",
-        "body": "$MSFT $TSLA $AAPL $NVDA $AMZN \nMETA GOOGL\n\n🔥🔥🔥\n\n💎",
-        "created_at": "2026-12-06T03:15:14Z",
-        "sentiment": ""
-      },
-      {
-        "user": "openclassaction2",
-        "body": "$AAPL is falling because of fears that risk appetite is just gone, payrolls down 6,000 in November against about 86,000 to 90,000 expected, Nasdaq down about 2.4 percent. (But Apple was the defensive name, the cash machine you hide in when growth gets shaky.) AI stocks fall because AI revenue stalle",
-        "created_at": "2026-12-06T02:02:44Z",
-        "sentiment": ""
-      },
-      {
-        "user": "yassine1989",
-        "body": "$AAPL \nت",
-        "created_at": "2026-12-06T01:01:42Z",
-        "sentiment": ""
-      },
-      {
-        "user": "DeltaThetaBravo",
-        "body": "$SPY $QQQ $NVDA $AAPL $TSLA \n\nHappy Hannukah my friends.",
-        "created_at": "2026-12-06T00:36:30Z",
-        "sentiment": ""
-      },
-      {
-        "user": "PivotPoint_101Official",
-        "body": "$SPY $BTC.X $AAPL $NVDA \n#letstrade⚡️",
-        "created_at": "2026-12-06T00:29:06Z",
-        "sentiment": ""
-      },
-      {
-        "user": "ElliottwaveForecast",
-        "body": "$AAPL: a $499 iPhone—or $499 in Apple stock that grew to $48,000? Our bullish outlook points to further upside. 👀 \nhttps://elliottwave-forecast.com/stock-market/iphone-vs-apple-stock/ \n \nThe next opportunity starts with preparation. See the structure behind our outlook before the next advance. \n \nTr",
-        "created_at": "2026-12-06T00:14:24Z",
-        "sentiment": ""
-      },
-      {
-        "user": "openclassaction2",
-        "body": "$AAPL is falling because of fears that the weekend tape leaves the biggest stock in the index exposed when markets reopen. (But Apple fell only 0.28 percent in the selloff while $NVDA fell 7.81 percent, so the danger was never really about phones.) The index fell 1.5 percent even though more stocks ",
-        "created_at": "2026-12-05T23:33:45Z",
-        "sentiment": ""
-      },
-      {
-        "user": "Lansorep",
-        "body": "$AAPL",
-        "created_at": "2026-12-05T22:58:29Z",
+        "user": "Maribor",
+        "body": "$MU $AAPL https://appleinsider.com/articles/26/12/05/micron-confirms-its-not-making-mobile-nand-storage-anymore",
+        "created_at": "2026-12-06T13:29:05Z",
         "sentiment": "Bullish"
+      },
+      {
+        "user": "AdamBrennan2",
+        "body": "look how nicely the earnings tone of western digital $WDC has been trending up. meaning more positive words than negative words in the quarterly earnings release, and the gap has widened for several quarters in a row \n \nthey also raised guidance: next quarter revenue now $5.1B, up from $4.1B in the ",
+        "created_at": "2026-12-06T13:25:25Z",
+        "sentiment": ""
+      },
+      {
+        "user": "StocktwitsNews",
+        "body": "Dan Ives Calls Nvidia Scrutiny A ‘Dark Day’ For Jensen Huang, Sees Leadership Changes Ahead — Tech Bull Says This Stock Is His ‘Single Best Buy’\n\n$NVDA $AAPL $SPY $QQQ $DIA\n\nhttps://stocktwits.com/news/equity/markets/dan-ives-nvidia-scrutiny-dark-day-jensen-huang-aapl-stock-single-best-buy/cN5fO7BR9",
+        "created_at": "2026-12-06T13:19:52Z",
+        "sentiment": ""
+      },
+      {
+        "user": "openclassaction2",
+        "body": "$AAPL is falling because of fears that AI features will not move phones. (But Apple Intelligence was marketed as the reason to upgrade, the feature set that made the new phones different.) Marketed as essential, doubted as a gimmick, depending on the day. There is a settlement underneath this one th",
+        "created_at": "2026-12-06T12:42:10Z",
+        "sentiment": ""
       }
     ],
     "AMD": [
       {
-        "user": "openclassaction2",
-        "body": "$AMD is falling because of fears that OpenAI cannot pay for the buildout, down about 7 to 8 percent with the chip complex. \n \n(But OpenAI has pledged about 750 billion dollars of computing through 2030. The commitments did not shrink when the stock did.) \n \nSo AMD falls because the customer might be",
-        "created_at": "2026-12-06T05:39:05Z",
-        "sentiment": ""
-      },
-      {
-        "user": "openclassaction2",
-        "body": "$ARM is falling because of fears that the AI chip story cracked, down about 10.15 percent in the Dec 4 selloff, worse than most of the names that actually make chips. (But Arm makes no chips, it licenses designs, the toll booth that was supposed to get paid no matter who wins.) Toll booths do not fa",
-        "created_at": "2026-12-06T05:05:40Z",
-        "sentiment": ""
-      },
-      {
-        "user": "GunShow_Trader",
-        "body": "$NVDA  and the Export-Control Illusion \nWashington is chasing viral hearing clips. Bipartisan scrutiny here isn’t proof of coherent policy—it’s both parties competing for the same viral clip to look tough for constituents, while those same constituents’ 401(k)s absorb the collateral damage. \n \nLook ",
-        "created_at": "2026-12-06T04:37:00Z",
+        "user": "naanje",
+        "body": "$AMD",
+        "created_at": "2026-12-06T15:40:47Z",
         "sentiment": "Bullish"
       },
       {
-        "user": "openclassaction2",
-        "body": "$AMD is falling because of fears that its OpenAI supply deal was priced on growth that just went flat for two months. (But AMD was sold as the second source, the name that wins even if one customer stumbles, diversification was the pitch) One customer stalls and the second source falls about 8 perce",
-        "created_at": "2026-12-06T04:31:34Z",
-        "sentiment": ""
+        "user": "Buytheripsellthedipest",
+        "body": "$AMD $MU $NVDA $SNDK \n\nThe bubble... (SanDisk)\n🫶",
+        "created_at": "2026-12-06T15:23:15Z",
+        "sentiment": "Bullish"
       },
       {
-        "user": "openclassaction2",
-        "body": "$RMBS is falling because of fears that memory interface demand fades if AI servers slow. (But memory was priced as the scarcest input in the whole stack, the thing every accelerator waits on.) Scarce and unwanted in the same week. $AMD fell about 8 percent because its biggest AI customer stalled, an",
-        "created_at": "2026-12-06T04:24:01Z",
-        "sentiment": ""
-      },
-      {
-        "user": "StonkofMonteCristo",
-        "body": "$AMD first $390 then a little dead cat bounce to build hopium for bag holders and then $350. I’ll finish the story when we get there 🤭",
-        "created_at": "2026-12-06T04:08:14Z",
+        "user": "BecauseOfScout",
+        "body": "$AMD $MU $NVDA $SNDK Memory is a bubble guys. Margins increased 10X this year which is not sustainable. Guidance is lying.",
+        "created_at": "2026-12-06T15:18:50Z",
         "sentiment": "Bearish"
       },
       {
-        "user": "openclassaction2",
-        "body": "$NXPI is falling because of fears that car and industrial chip demand cracks when jobs soften and credit gets tight. (But NXP was never an OpenAI proxy, its chips go in cars and factories, not chatbots) One lab revenue report, about 50 billion annualized and about 20 percent below target, reprices a",
-        "created_at": "2026-12-06T03:59:21Z",
+        "user": "hpinvest",
+        "body": "$INTC $NVDA $AMD $TSM \nWow!! Almost everything is super green on Liquid. Its going to be a Green Monday, then!! Lets see\n\nhttps://x.com/LeifInvests/status/2129572187665322312?a=YSfYewp3emZkSCBmb88&amp;s=19",
+        "created_at": "2026-12-06T15:17:57Z",
         "sentiment": ""
       },
       {
-        "user": "openclassaction2",
-        "body": "$SHOP is falling because of fears that the consumer is done, jobs missed badly and AI capex fear is crushing every growth multiple. (But Shopify does not build AI models or rent GPUs, it takes a cut when small merchants sell things.) It still falls with $NVDA and $AMD, both down about 8 percent in t",
-        "created_at": "2026-12-06T03:08:18Z",
-        "sentiment": ""
-      },
-      {
-        "user": "BullseyeGains",
-        "body": "We trade chips with long-dated call spreads instead of shares or plain calls. Here&#39;s why. \n1. With expiration months away, time decay barely touches the position day to day. \n2. The call we sell pays for part of the one we buy and offsets a lot of the decay. \n3. When volatility drops, a spread l",
-        "created_at": "2026-12-06T03:06:45Z",
-        "sentiment": ""
-      },
-      {
-        "user": "TickrTalk0007",
-        "body": "$AMD $NVDA $SOXL 🥳",
-        "created_at": "2026-12-06T02:42:46Z",
+        "user": "SimplifiedTrader",
+        "body": "$AMD if Nvidia goes green tmrw we should blast off hopefully 500 eow",
+        "created_at": "2026-12-06T15:16:47Z",
         "sentiment": "Bullish"
+      },
+      {
+        "user": "epstok6789",
+        "body": "$AMD An Anthropic cofounder drops an AI compute bombshell that AI models are trained with much less compute power. Does it mean OpenAI and Anthropic will spend less on GPUs investment.",
+        "created_at": "2026-12-06T15:04:39Z",
+        "sentiment": ""
+      },
+      {
+        "user": "VIN1P",
+        "body": "$NVDA $AMD $MU $SPY \n\nRipping on hyper! 😀",
+        "created_at": "2026-12-06T14:54:43Z",
+        "sentiment": ""
+      },
+      {
+        "user": "tml4eva15",
+        "body": "$AMD",
+        "created_at": "2026-12-06T14:43:12Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "RAMS_SB_2022",
+        "body": "$SOXL now up 0.65. $MU up 17.  $NVDA up 1.20.  $AMD up 2.",
+        "created_at": "2026-12-06T14:31:42Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Mrbullsociety",
+        "body": "Friday was a bloodbath for chips. $NVDA fell 8% to $138.81, wiping out about $270 billion in a day, as $AMD and Broadcom sank 8% too. The AI trade is cracking.",
+        "created_at": "2026-12-06T14:23:14Z",
+        "sentiment": ""
       }
     ],
     "TSM": [
       {
-        "user": "openclassaction2",
-        "body": "$TSM is falling because of fears that the AI chip cycle is over, the Philadelphia Semiconductor Index down 6.4 percent dragging the foundry with everything else. (But TSMC just announced an additional 100 billion dollars for Arizona, the first 1.4nm process landing in the US, companies do not commit",
-        "created_at": "2026-12-06T05:00:22Z",
+        "user": "hpinvest",
+        "body": "$INTC $NVDA $AMD $TSM \nWow!! Almost everything is super green on Liquid. Its going to be a Green Monday, then!! Lets see\n\nhttps://x.com/LeifInvests/status/2129572187665322312?a=YSfYewp3emZkSCBmb88&amp;s=19",
+        "created_at": "2026-12-06T15:17:57Z",
+        "sentiment": ""
+      },
+      {
+        "user": "thed0G",
+        "body": "$ASML $NVDA $TSM mass report this spamming moron. 👇👇",
+        "created_at": "2026-12-06T14:43:13Z",
+        "sentiment": ""
+      },
+      {
+        "user": "parcha",
+        "body": "https://finance.yahoo.com/technology/ai/articles/smart-money-billionaire-investor-george-124002323.html\n$GOOGL $GOOG $INTC $TSM \nBillionaire George Soros has a long track record of being a top investor, so when he is buying a stock, it is worth digging into. In the third quarter, the hedge fund mana",
+        "created_at": "2026-12-06T14:15:31Z",
+        "sentiment": ""
+      },
+      {
+        "user": "hpinvest",
+        "body": "$INTC $NVDA $AMD $TSM \n&quot;Options traders are piling into bullish bets on U.S. equities, positioning for a year-end rally as underinvested hedge funds and money managers potentially scramble to catch up with market gains.\n\nInvestors are deploying millions of dollars in call options tied to the S&",
+        "created_at": "2026-12-06T13:36:28Z",
         "sentiment": ""
       },
       {
         "user": "openclassaction2",
-        "body": "$TJX is falling because of fears that the shopper is done, one soft jobs print and every retail name gets marked down together. (But off price retail was built for exactly this, when budgets tighten shoppers trade down to the discount racks, that is the pitch in every downturn.) Trade down wins in a",
-        "created_at": "2026-12-06T04:47:24Z",
+        "body": "$TSM is falling because of fears that AI chip demand cools and the foundry built for a boom gets left with capacity. (But this is the one factory the whole industry needs, every rival design still runs through the same lines) Indispensable on the way up, cyclical on the way down, same lines running ",
+        "created_at": "2026-12-06T13:27:51Z",
         "sentiment": ""
       },
       {
         "user": "openclassaction2",
-        "body": "$TSM is falling because of fears that AI chip demand cannot support all this new capacity, even as it adds another $100 billion to its Arizona investment. (But for two years the worry was the opposite, not enough capacity, not enough chips, build faster.) Now building faster is the problem. $NVDA fa",
-        "created_at": "2026-12-06T02:01:37Z",
+        "body": "$TSM is falling because of fears that AI chip demand slows from here. (But every chip in this trade, from every rival designer, still has to be made somewhere, and this is basically the somewhere.) Rivals fall against each other and the toll road they all share falls with them. $ORCL slid almost 10 ",
+        "created_at": "2026-12-06T12:24:02Z",
         "sentiment": ""
       },
       {
         "user": "openclassaction2",
-        "body": "$MU is falling because of fears that memory was priced for an AI buildout that never slows down, the semiconductor index down about 6.4 percent in the coverage. (But memory was called the bottleneck, the one piece AI cannot run without.) Software falls because AI is too strong, memory falls because ",
-        "created_at": "2026-12-06T02:00:24Z",
+        "body": "$ASML is falling because of fears that AI chip demand slows, the one company with no real competitor for the machines every chip needs. \n \n(But a monopoly toll booth is supposed to be the safest seat in a boom. If the orders were locked in for years, the toll booth would not trade like the travelers",
+        "created_at": "2026-12-06T12:08:56Z",
         "sentiment": ""
       },
       {
         "user": "openclassaction2",
-        "body": "$INTC is falling because of fears that foundry hopes need endless AI orders to survive, and Intel fell more than 7 percent, per reports. (But Intel was supposed to be the national champion, too strategic to fail, backed by policy.) $TSM even announced another 100 billion dollars for Arizona, and chi",
-        "created_at": "2026-12-06T01:38:32Z",
-        "sentiment": ""
-      },
-      {
-        "user": "ElliottwaveForecast",
-        "body": "$NVDA fell 48%, then jumped 31%—don’t let a FLAT confuse you. $TSM may reveal the next move before it unfolds. 👀 \nhttps://elliottwave-forecast.com/stock-market/nvda-tsm-elliott-wave-flat/ \n \nFear follows price. Our members follow structure. See why the correction matters for the next opportunity. \n ",
-        "created_at": "2026-12-05T22:29:26Z",
-        "sentiment": ""
-      },
-      {
-        "user": "puckfan",
-        "body": "$NVDA $MU $TSM  Buying now.  \nLet&#39;s talk in a year.  \nIf I&#39;m wrong I&#39;m wrong but  really don&#39;t think I am.  \n#patience \nRight, Axel?",
-        "created_at": "2026-12-05T21:39:15Z",
-        "sentiment": "Bullish"
-      },
-      {
-        "user": "puckfan",
-        "body": "$TSM Long and strong. \n Thanks for the cheapies, clowns. 🤣😆 \nhttps://www.youtube.com/watch?v=DEXEQxsBTcI",
-        "created_at": "2026-12-05T21:34:42Z",
-        "sentiment": "Bullish"
-      },
-      {
-        "user": "openclassaction2",
-        "body": "$TSM is falling because of fears that even the safest AI supplier gets repriced when OpenAI revenue comes in flat versus late September, about 20 percent below its Q4 target per reports. \n \n(But TSMC just added another 100 billion dollars in Arizona investment on top of its existing commitment.) \n \n",
-        "created_at": "2026-12-05T21:25:32Z",
+        "body": "$TSM is falling because of fears that AI demand will not fill all the new capacity being built. (But TSMC just added another $100 billion to its Arizona investment, on top of what was already committed) You do not add $100 billion if the order book is empty. Chips fall because AI is weak, and the sa",
+        "created_at": "2026-12-06T09:41:11Z",
         "sentiment": ""
       },
       {
         "user": "openclassaction2",
-        "body": "$INTC is falling because of fears that the PC business cannot carry a company that spent years chasing the AI story from behind. \n \n(But Intel was pitched as the comeback name, the one that would win either way, foundry or chips.) \n \n$TSM is spending like AI demand never ends, and $AMD falls when AI",
-        "created_at": "2026-12-05T21:24:31Z",
+        "body": "$TSM is falling because of fears that chip demand cracks if AI spending slows, even after adding 100 billion dollars in Arizona investment. \n \n(But a foundry with real factories, real customers, and real orders is being traded like a promise from a private lab.) \n \nOpenAI revenue was flat for two mo",
+        "created_at": "2026-12-06T08:47:12Z",
+        "sentiment": ""
+      },
+      {
+        "user": "openclassaction2",
+        "body": "$TSM is falling because of fears that the AI chip cycle peaked, the Philadelphia Semiconductor Index down 6.4 percent in the selloff. \n \n(But TSMC just added another 100 billion dollars of Arizona investment on top of its existing US commitment, real factories, real ground being broken.) \n \nA compan",
+        "created_at": "2026-12-06T06:41:06Z",
         "sentiment": ""
       }
     ],
     "MSFT": [
       {
+        "user": "DidYouReadThis",
+        "body": "#Rate #Survey #Dec. 2026 and #Jan 2027, #comment if different #guess? Also #Icymi #Congrats #OutlookTherapeutics on FDA approval July 2026 for bevacizumab for wet age related macular degeneration! #investing #healthcare #eyecare $QQQ $MSFT $BRK.B $AAPL",
+        "created_at": "2026-12-06T14:27:15Z",
+        "sentiment": ""
+      },
+      {
+        "user": "SargeSchultz",
+        "body": "$MSFT forget about why it is falling. The price is irrelevant. Story remains the same. They make billions and much more in the future. They are the top dog in the industry, no pun intended. $900 by this time next year. Think yearly not daily, buy strategically and learn from selling only to rebalanc",
+        "created_at": "2026-12-06T13:40:15Z",
+        "sentiment": ""
+      },
+      {
         "user": "openclassaction2",
-        "body": "$MSFT is falling because of fears that Copilot revenue cannot carry the capex bill, the AI add on was supposed to print money inside every Office seat. \n \n(But Microsoft was supposed to be the safe AI name, real cash flow, real customers, not a startup story.) \n \nAnthropic jumps 4.1 percent on the s",
-        "created_at": "2026-12-06T05:50:35Z",
+        "body": "$MSFT is falling because of fears that capex is a one way street, you spend hundreds of billions first and hope revenue shows up later. (But capex was the proof of demand, every announcement was cheered as locked in growth) Cheered when spent, punished when counted. $NOW falls because AI is supposed",
+        "created_at": "2026-12-06T13:34:49Z",
         "sentiment": ""
       },
       {
-        "user": "snowPOW",
-        "body": "$BB QNX listed over and over \n \n$MSFT  \n$AMZN  \n$NVDA",
-        "created_at": "2026-12-06T05:03:20Z",
+        "user": "AdamBrennan2",
+        "body": "When you rank Hyperscale Cloud stocks on quality growth, $GOOGL comes out on top \n \nThis looks for high quality and fat margins that are still compounding \n \nMSFT (Microsoft) has the highest quality score of the six at 84, while META (Meta) is close behind and ORCL (Oracle) shows the fastest forward",
+        "created_at": "2026-12-06T13:25:15Z",
         "sentiment": ""
       },
       {
         "user": "openclassaction2",
-        "body": "$MSFT is falling because of fears that its AI spending will crush margins long before Copilot revenue proves itself. (But Microsoft was rewarded for that same spending for two years, capex was vision then and is waste now, and nothing in the business changed this week except the price) Away from the",
-        "created_at": "2026-12-06T04:38:26Z",
+        "body": "$PYPL is falling because of fears that AI shopping agents skip the checkout button entirely, the agent pays and the brand disappears. (But payments were supposed to be the toll road for AI commerce, every agent transaction still has to settle somewhere) Toll road when AI commerce is the pitch, roadk",
+        "created_at": "2026-12-06T13:06:00Z",
         "sentiment": ""
       },
       {
-        "user": "Thx1138scpo",
-        "body": "$MSFT If you know, you know.",
-        "created_at": "2026-12-06T03:44:08Z",
-        "sentiment": ""
-      },
-      {
-        "user": "Dsaad11",
-        "body": "$NVDA any shorts concerned that $BTC.X is recovering! Will be the biggest rally on Monday! $MSFT 🚀🚀🚀",
-        "created_at": "2026-12-06T03:18:04Z",
-        "sentiment": "Bullish"
-      },
-      {
-        "user": "mikesterz7",
-        "body": "$MSFT $TSLA $AAPL $NVDA $AMZN \nMETA GOOGL\n\n🔥🔥🔥\n\n💎",
-        "created_at": "2026-12-06T03:15:14Z",
-        "sentiment": ""
-      },
-      {
-        "user": "DAW6S",
-        "body": "$LNVGY $DELL $MSFT https://youtu.be/Gn7jDmBp7gY",
-        "created_at": "2026-12-06T03:13:07Z",
+        "user": "royalq8",
+        "body": "$EROC $ANT $VTS.X $META $MSFT",
+        "created_at": "2026-12-06T12:15:17Z",
         "sentiment": "Bullish"
       },
       {
         "user": "openclassaction2",
-        "body": "$MSFT is falling because of fears that its biggest AI customer is stalling, OpenAI revenue about 20 percent below its internal target and flat for two months. (But Microsoft was priced as diversified, cloud, software, enterprise, not a single customer bet) Diversified when it rises, concentrated whe",
-        "created_at": "2026-12-06T02:44:31Z",
+        "body": "$MSFT is falling because of fears that the AI trade is unwinding, and the most liquid name in the trade gets sold first. \n \n(But nothing about Microsoft&#39;s own business changed this week. The ads, the cloud contracts, the subscriptions are all still there) \n \nIt falls because it can be sold, size",
+        "created_at": "2026-12-06T12:08:26Z",
+        "sentiment": ""
+      },
+      {
+        "user": "Academia",
+        "body": "$TTWO $RBLX $MSFT\n\nLife decisions at 2AM 😂\n\nOf course, choose the gun.",
+        "created_at": "2026-12-06T11:39:06Z",
         "sentiment": ""
       },
       {
         "user": "openclassaction2",
-        "body": "$GOOGL is falling because of fears that AI search spending eats the cash cow before it pays back. (But when Google reports strong cloud and search, the stock still goes down on capex worries) $MSFT falls because AI is too expensive, $CRM falls because AI is too cheap and will replace software. So AI",
-        "created_at": "2026-12-06T02:42:44Z",
+        "body": "$MSFT is falling because of fears that AI data center spending never turns into AI profit. (But the data centers were the proof of seriousness, every groundbreaking was sold as demand you could see from the road.) Visible on the way up, a cost problem on the way down. Away from the tape, per open cl",
+        "created_at": "2026-12-06T11:19:27Z",
         "sentiment": ""
       },
       {
-        "user": "KenFaulkenberry",
-        "body": "$MSFT  \nIs Microsoft (MSFT) priced for attractive long-term returns? Read my analysis of its strengths, AI opportunities, risks, and valuation. \nhttps://substack.com/home/post/p-228040504",
-        "created_at": "2026-12-06T02:05:06Z",
+        "user": "openclassaction2",
+        "body": "$CRM is falling because of fears that AI makes software obsolete, agents do the work and the seats disappear. (But $MSFT and the other platforms sell the very AI that is supposed to kill the software, and they fall too, on fears AI revenue is too weak.) AI is too strong for the software names and to",
+        "created_at": "2026-12-06T11:00:49Z",
         "sentiment": ""
       }
     ],
     "GOOG": [
+      {
+        "user": "AFONSOEV_",
+        "body": "Tesla, Waymo and Zoox Get Path to Driverless Airport Rides in California — EV $TSLA $GOOG $AMZN https://eletric-vehicles.com/zoox/tesla-waymo-and-zoox-get-path-to-driverless-airport-rides-in-california/",
+        "created_at": "2026-12-06T15:37:54Z",
+        "sentiment": ""
+      },
+      {
+        "user": "NVIDIAISTRASH",
+        "body": "$GOOG 287 on hyper right now",
+        "created_at": "2026-12-06T14:45:26Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "parcha",
+        "body": "https://finance.yahoo.com/technology/ai/articles/smart-money-billionaire-investor-george-124002323.html\n$GOOGL $GOOG $INTC $TSM \nBillionaire George Soros has a long track record of being a top investor, so when he is buying a stock, it is worth digging into. In the third quarter, the hedge fund mana",
+        "created_at": "2026-12-06T14:15:31Z",
+        "sentiment": ""
+      },
+      {
+        "user": "zarnold559",
+        "body": "gut feeling is to sit 30-40% cash, then evenly distributed across $META , $GOOG , $ANT , $GLD , and $TLT for the next 3 months and do basically nothing until the economy rolls over. get the ai exposure, social doesnt die and Zuckerberg is invincible to scandal, GLD and TLT to ”hedge”",
+        "created_at": "2026-12-06T14:14:16Z",
+        "sentiment": ""
+      },
+      {
+        "user": "parcha",
+        "body": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-singles-one-stock-140300939.html\n$GOOGL $GOOG $QQQ $SPY \nCramer said he considered Alphabet historically cheap and noted that the CNBC Investing Club had recently added to its position.",
+        "created_at": "2026-12-06T14:13:45Z",
+        "sentiment": ""
+      },
+      {
+        "user": "VectorVictor",
+        "body": "$CRWV $NVDA $PLTR $FRVO $GOOG ”To my point - somebody finally said it” - John Ratcliffe, CIA Director. NOBODY GETS IN THE WAY OF “THE NEW MANHATTAN PROJECT - NOBODY!!",
+        "created_at": "2026-12-06T13:59:40Z",
+        "sentiment": ""
+      },
+      {
+        "user": "AdamBrennan2",
+        "body": "weibo $WB sells ads on a chinese social platform, and most valuation methods put its fair value well above today&#39;s price \n \nnone of them say it is priced above fair value, and the rest say fairly valued. even price to earnings against its own history lands close to the price \n \nthe middle of all",
+        "created_at": "2026-12-06T13:24:55Z",
+        "sentiment": ""
+      },
+      {
+        "user": "NVIDIAISTRASH",
+        "body": "$GOOG 300 by end of year",
+        "created_at": "2026-12-06T12:41:26Z",
+        "sentiment": "Bullish"
+      },
       {
         "user": "openclassaction2",
         "body": "$GOOG is falling because of fears that AI spending will never pay back, OpenAI stuck at about 50 billion annualized and about 20 percent below its own target. (But Alphabet was treated as one of the funders who could simply spend less, it fell only about 2 percent while $NVDA fell 7.81 percent, and ",
@@ -385,115 +433,67 @@
         "body": "$GOOG 270",
         "created_at": "2026-12-06T02:04:36Z",
         "sentiment": "Bearish"
-      },
-      {
-        "user": "ChillGil",
-        "body": "$GOOG Long term holding this should go back to 350$-380$ just hotta be patient.",
-        "created_at": "2026-12-06T01:46:11Z",
-        "sentiment": "Bullish"
-      },
-      {
-        "user": "ChillerID",
-        "body": "$IONQ $QBTS $INFQ $GOOG For anyone interested in quantum-resistant crypto. Awesome momentum! 🚀",
-        "created_at": "2026-12-05T23:06:45Z",
-        "sentiment": ""
-      },
-      {
-        "user": "the_calm_one",
-        "body": "$GOOG $GOOGM",
-        "created_at": "2026-12-05T22:52:38Z",
-        "sentiment": "Bearish"
-      },
-      {
-        "user": "Tofu1",
-        "body": "$GOOG 300 when",
-        "created_at": "2026-12-05T20:24:34Z",
-        "sentiment": ""
-      },
-      {
-        "user": "VeryContent",
-        "body": "$ANT stairway to heaven, byatches! Screw you yesterday&#39;s lunch! $ORCL $GOOG",
-        "created_at": "2026-12-05T18:36:50Z",
-        "sentiment": ""
-      },
-      {
-        "user": "ToeJoe",
-        "body": "$QQQ $spY $diA $gooG $aapL $",
-        "created_at": "2026-12-05T18:21:23Z",
-        "sentiment": ""
-      },
-      {
-        "user": "Trading_up_portfolio",
-        "body": "$GOOG",
-        "created_at": "2026-12-05T17:25:47Z",
-        "sentiment": ""
-      },
-      {
-        "user": "snowPOW",
-        "body": "$BB this can&#39;t be understated! \n \nQNX is secure for so many reasons. \n \nIt&#39;s not just a stand alone, with Certicom. \n \n$MSFT knows this \n$AMZN knows this \n$GOOG knows this \nEven $AAPL knows this. \n \nYeah, THAT BlackBerry.",
-        "created_at": "2026-12-05T16:15:11Z",
-        "sentiment": ""
       }
     ],
     "META": [
       {
-        "user": "openclassaction2",
-        "body": "$META is falling because of fears that AI spending has no ceiling, hundreds of billions into data centers for chatbots that still lose money per query. \n \n(But software names like $CRM fall on the same day because AI is supposedly too strong and will eat them.) \n \nSo AI is too weak to pay Meta back ",
-        "created_at": "2026-12-06T05:51:43Z",
-        "sentiment": ""
-      },
-      {
-        "user": "MountCapital",
-        "body": "$META $550 by Friday",
-        "created_at": "2026-12-06T05:20:54Z",
-        "sentiment": "Bearish"
-      },
-      {
-        "user": "TrendSeeker2025",
-        "body": "$META   Take us back to $700",
-        "created_at": "2026-12-06T05:09:47Z",
+        "user": "Yeetbeast",
+        "body": "$META 10M+ Muse sign ups in 6 weeks is wild but falls on muse charm release",
+        "created_at": "2026-12-06T15:28:59Z",
         "sentiment": "Bullish"
       },
       {
-        "user": "openclassaction2",
-        "body": "$META is falling because of fears that AI spending eats the ad business alive, capex first and questions later. (But Meta was nearly flat in the worst of the selloff coverage while chip names fell 7 and 8 percent, so the fear is selective, it hits where the big positions need an exit.) Software fall",
-        "created_at": "2026-12-06T04:54:55Z",
+        "user": "Ep1219",
+        "body": "$META everyone everyone don&#39;t be fooled don&#39;t be fooled. This is $1000 stock. It&#39;s been pretty hectic. It&#39;s been dead money for 2 1/2 years but it&#39;s $1000 stock. Everyone should&#39;ve been adding for the last 2 1/2 years this isn&#39;t gonna be an animal at least MUSEMUSEMUSE.",
+        "created_at": "2026-12-06T15:17:25Z",
         "sentiment": ""
       },
       {
-        "user": "Thx1138scpo",
-        "body": "$META",
-        "created_at": "2026-12-06T03:41:05Z",
+        "user": "sethmarcus",
+        "body": "Most of Midterm Year to Pre-Election gains are backloaded in Pre-Election year, with most peaks $COMPQ in December of Pre-Election Year $QQQ  \n \nOct 6, 2026 high calculated from March low, doubtful that will be the high with Pre-Election year still well-ahead and EPS still strong. \n \n$MAGS $META $GO",
+        "created_at": "2026-12-06T14:24:08Z",
+        "sentiment": ""
+      },
+      {
+        "user": "zarnold559",
+        "body": "gut feeling is to sit 30-40% cash, then evenly distributed across $META , $GOOG , $ANT , $GLD , and $TLT for the next 3 months and do basically nothing until the economy rolls over. get the ai exposure, social doesnt die and Zuckerberg is invincible to scandal, GLD and TLT to ”hedge”",
+        "created_at": "2026-12-06T14:14:16Z",
         "sentiment": ""
       },
       {
         "user": "openclassaction2",
-        "body": "$META is falling because of fears that AI spending has no clear return, the capex bill keeps growing while OpenAI revenue went flat at about 50 billion annualized. (But Meta was sold as the AI winner that could spend because its ads print cash) Ads print cash until the tape needs a victim. Away from",
-        "created_at": "2026-12-06T02:43:33Z",
+        "body": "$META is falling because of fears that the AI spend never pays back, the capex is enormous and the return is a promise. (But the ad business kept printing money through every one of these panics, that was the safety net.) Safety net on the way up, ignored on the way down, same cash flow. Away from t",
+        "created_at": "2026-12-06T14:09:18Z",
         "sentiment": ""
       },
       {
-        "user": "BullishAaFf",
-        "body": "$FFAI $NIO $NVDA $META $TSLA  \nhttps://youtu.be/gi7sdElQ8SI?is=jOugA_QZFd_4-Ytq",
-        "created_at": "2026-12-06T02:38:03Z",
-        "sentiment": "Bullish"
+        "user": "openclassaction2",
+        "body": "$AMZN is falling because of fears that the AI buildout bill keeps growing while retail margins stay thin. (But the cloud business was the profit engine, the steady base that made the big bets safe) Engine in the boom, bill in the selloff, same company. $META falls on AI spending, $ORCL falls on AI s",
+        "created_at": "2026-12-06T13:25:44Z",
+        "sentiment": ""
       },
       {
-        "user": "BullishAaFf",
-        "body": "$FFAI $NIO $NVDA $META $TSLA",
-        "created_at": "2026-12-06T02:17:19Z",
-        "sentiment": "Bullish"
+        "user": "AdamBrennan2",
+        "body": "When you rank Hyperscale Cloud stocks on quality growth, $GOOGL comes out on top \n \nThis looks for high quality and fat margins that are still compounding \n \nMSFT (Microsoft) has the highest quality score of the six at 84, while META (Meta) is close behind and ORCL (Oracle) shows the fastest forward",
+        "created_at": "2026-12-06T13:25:15Z",
+        "sentiment": ""
       },
       {
-        "user": "BullishAaFf",
-        "body": "$FFAI $NIO $NVDA $META $TSLA  \nDo you think the Nvidia remix of &quot;Back That Tesla Up&quot; will go to #1? 🤔",
-        "created_at": "2026-12-06T02:12:48Z",
-        "sentiment": "Bullish"
+        "user": "AdamBrennan2",
+        "body": "weibo $WB sells ads on a chinese social platform, and most valuation methods put its fair value well above today&#39;s price \n \nnone of them say it is priced above fair value, and the rest say fairly valued. even price to earnings against its own history lands close to the price \n \nthe middle of all",
+        "created_at": "2026-12-06T13:24:55Z",
+        "sentiment": ""
       },
       {
         "user": "openclassaction2",
-        "body": "$META is falling because of fears that massive AI capex will never turn into real returns. (But Meta was cheered for that same capex all year, every data center was called vision until the tape turned.) Now the spending is reckless, before it was leadership. OpenAI went flat at about 50 billion annu",
-        "created_at": "2026-12-06T01:12:35Z",
+        "body": "$META is falling because of fears that AI spending is eating the ad cash flow that funds the whole company. (But ads were supposed to be where AI pays first, better targeting, cheaper creative, more profit per ad) Pays first in the pitch, costs first in the selloff. $NVDA fell about 7.5 percent on f",
+        "created_at": "2026-12-06T13:19:28Z",
+        "sentiment": ""
+      },
+      {
+        "user": "openclassaction2",
+        "body": "$LLY is falling because of fears that even the strongest drug story gets sold when risk comes off across the board. (But pharma was the non AI shelter, real patients, real prescriptions, nothing to do with GPU capex) Shelter when AI flies, sold when AI falls, so there is no shelter in the story at a",
+        "created_at": "2026-12-06T13:11:29Z",
         "sentiment": ""
       }
     ]
