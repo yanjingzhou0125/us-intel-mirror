@@ -1,255 +1,267 @@
 {
-  "ts": "2026-12-12 19:57:36",
+  "ts": "2026-12-13 08:25:49",
   "tickers": {
     "NVDA": [
       {
-        "user": "ScalperAmos1",
-        "body": "$NVDA Happy Weekend! \nTime for Santa Rally !",
-        "created_at": "2026-12-12T19:51:55Z",
+        "user": "armanshojaei",
+        "body": "$NVDA It was a healthy correction. When I bought at $170, I regretted not waiting for a better entry. Well, thank you, Jensen! You gave me another opportunity to add at $125. 😉 \n \nThe fundamentals haven’t changed: AI is still in its early stages. Massive investments in data centers, computing infras",
+        "created_at": "2026-12-13T08:07:48Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Panicselller",
+        "body": "$NVDA it’s all true, but market doesn’t work this way, 83$ first any upside",
+        "created_at": "2026-12-13T08:04:38Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Sofly925",
+        "body": "$NVDA",
+        "created_at": "2026-12-13T08:01:40Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "GreylockSec",
+        "body": "$NVDA ...Wake up peeps! ...Big Tech CapEx is expected to balloon once again from roughly $700 billion in &#39;2026 across major U.S. hyperscalers and to surge well past $1 trillion in 2027—roughly $1.37 trillion to nearly $1.5 trillion depending on the cohort —driven by AI data center build-outs....",
+        "created_at": "2026-12-13T07:55:40Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Slapi",
+        "body": "$AMD $NVDA Is life imitating art? 2017, if you know...",
+        "created_at": "2026-12-13T07:50:46Z",
         "sentiment": ""
       },
       {
-        "user": "tradingse",
-        "body": "$NVDA The ability to issue shares or borrow money is access to capital, not cash on hand.\n\nYou’re assuming NVIDIA will still be generating the same cash flow when these guarantees are triggered. If data centre operators start experiencing financial difficulties because AI demand weakens, don’t you t",
-        "created_at": "2026-12-12T19:51:26Z",
+        "user": "kingdrea",
+        "body": "$NVDA the noise is export control laws not company’s financial or production issues. The company still great and profitable",
+        "created_at": "2026-12-13T07:49:40Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "econometrics101",
+        "body": "$NVDA .",
+        "created_at": "2026-12-13T07:40:47Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Clypt",
+        "body": "$NVDA\n\nWhile Nasdaq is closed, NVDA perpetuals are still trading on Hyperliquid.\n\nI’m watching weekend order flow, whale positioning, funding rates, and liquidation exposure ahead of Monday’s open.\n\nCould be an interesting early sentiment indicator, although weekend liquidity is thin.",
+        "created_at": "2026-12-13T07:40:25Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Espressolife4me",
+        "body": "$NVDA You guys will soon miss the $120. That day is not far away.",
+        "created_at": "2026-12-13T07:31:58Z",
         "sentiment": ""
       },
       {
-        "user": "ScalperAmos1",
-        "body": "$NVDA let the Santa 🧑‍🎄 Rally begin.",
-        "created_at": "2026-12-12T19:50:20Z",
-        "sentiment": ""
-      },
-      {
-        "user": "Riverrat69",
-        "body": "$NVDA Nvidia opened slightly lower Friday, fell below its Nov. 20 low, then recovered to close up 1.56% at $127.53, its first open-down, close-up Friday since July 10,",
-        "created_at": "2026-12-12T19:49:36Z",
-        "sentiment": ""
-      },
-      {
-        "user": "tradingse",
-        "body": "$NVDA I’m not questioning why lenders require guarantees on large infrastructure projects. I’m questioning why NVIDIA, the equipment supplier, is assuming some of that financial risk to facilitate sales of its own products.\n\nYou originally claimed these investments pay for themselves within one or t",
-        "created_at": "2026-12-12T19:49:00Z",
-        "sentiment": ""
-      },
-      {
-        "user": "FBP",
-        "body": "$NVDA the mightiest often fall the hardest. https://www.wsj.com/finance/stocks/nvidia-china-executive-affair-jay-puri-cenly-chen-a42d733b  Also fun fact, buffet had a throuple only it was semi public lmao $BRK.A",
-        "created_at": "2026-12-12T19:47:37Z",
-        "sentiment": ""
-      },
-      {
-        "user": "Nouseforanames",
-        "body": "@Toorichtocare $NVDA For those unfamiliar with @tradingse I encourage you to review his posting history before giving weight to his commentary.\n\nFor approximately four years, he has posted relentlessly negative commentary about AMC, including weekends and holidays, despite stating that he holds no s",
-        "created_at": "2026-12-12T19:44:39Z",
-        "sentiment": ""
-      },
-      {
-        "user": "Nouseforanames",
-        "body": "@jeojackson $NVDA For those unfamiliar with @tradingse I encourage you to review his posting history before giving weight to his commentary.\n\nFor approximately four years, he has posted relentlessly negative commentary about AMC, including weekends and holidays, despite stating that he holds no shar",
-        "created_at": "2026-12-12T19:43:13Z",
-        "sentiment": ""
-      },
-      {
-        "user": "Nouseforanames",
-        "body": "$NVDA @NordVPN2 His comment about NVIDIA may very well be spot on. That&#39;s not what I&#39;m addressing.\n\nI&#39;m providing context about his posting history. For FOUR YEARS, he has relentlessly attacked AMC, averaging ten posts a day, including weekends and holidays, despite claiming to hold ZERO",
-        "created_at": "2026-12-12T19:40:22Z",
-        "sentiment": ""
-      },
-      {
-        "user": "ace_of_king",
-        "body": "$NVDA $SPY $QQQ $ORCL \n\nNVDA forecast for Monday\n\n1. Expected intraday low $123–$125\n2. Expected intraday high $131–$134\n3. Likely closing range $127–$130\n4. Bearish breakdown $120–$122\n5. Strong bullish recovery $135–$138\n\nThese are the scenario estimates, not guaranteed trading levels.\n\nImportant ",
-        "created_at": "2026-12-12T19:36:17Z",
+        "user": "Hes0yam",
+        "body": "$NVDA i need 140$ eoy,200 eoy 2027,and 400$ 2030..is too much to ask?",
+        "created_at": "2026-12-13T07:25:20Z",
         "sentiment": ""
       }
     ],
     "TSLA": [
       {
-        "user": "Leonx",
-        "body": "$TSLA more Cybercabs coming every week. This makes a meaningful difference for these people who need it.",
-        "created_at": "2026-12-12T19:25:24Z",
+        "user": "PalladiumMidas19",
+        "body": "$TSLA",
+        "created_at": "2026-12-13T07:51:05Z",
+        "sentiment": ""
+      },
+      {
+        "user": "Audrey7688",
+        "body": "$SPY $SLV $TSLA $BTC.X  I have been blessed with luxuries I have been able to experience and met with unconditional love. I hope you are all able to experience the same and if not if this realm than the next!",
+        "created_at": "2026-12-13T07:31:40Z",
         "sentiment": "Bullish"
       },
       {
-        "user": "Zinged",
-        "body": "$TSLA another tool posting about me and then instantly blocking me.",
-        "created_at": "2026-12-12T19:23:02Z",
+        "user": "MrAppleseed23",
+        "body": "$TSLA DNC economic plan is to import millions of homosexuals and pay surgeons top dollar via USA taxs for their bottom surgeries. \n \nEvil fcking DNC must be stopped at all cost.",
+        "created_at": "2026-12-13T07:17:39Z",
         "sentiment": ""
       },
       {
-        "user": "OnTrader1",
-        "body": "$MU $2400 🎯\n\nPrice action is similar to $TSLA",
-        "created_at": "2026-12-12T19:18:41Z",
+        "user": "StocktwitsNews",
+        "body": "TSLA Stock Has Tumbled Over 22% This Year — Gary Black Sees It Falling Further: Here&#39;s Why\n\n$TSLA $SPY $QQQ\n\nhttps://stocktwits.com/news/equity/markets/tsla-stock-fall-over-22-ytd-2026-gary-black-sees-tesla-shares-falling-further/cN5tXBFR9zF",
+        "created_at": "2026-12-13T05:51:44Z",
+        "sentiment": ""
+      },
+      {
+        "user": "lastofferin",
+        "body": "$DJT $SPY  $QQQ  $TSLA  $NVDA  the Bible says in Jesus time the foreigners paid taxes to the king not the citizens that the citizens did not pay taxes!!",
+        "created_at": "2026-12-13T04:22:32Z",
+        "sentiment": ""
+      },
+      {
+        "user": "elitetradingclub",
+        "body": "$TSLA why r u posting this when market is closed on a Sat night?? What a loser",
+        "created_at": "2026-12-13T03:42:35Z",
+        "sentiment": ""
+      },
+      {
+        "user": "OnlyTesla",
+        "body": "$TSLA So AI may kill us all in time but it won&#39;t throw your cybercab into the ocean or an oncoming Semi trailer. Demand for suicide by AV car is likely to fall going forward. (And Ketamine Key man bathtub drowning).",
+        "created_at": "2026-12-13T03:33:10Z",
+        "sentiment": "Bearish"
+      },
+      {
+        "user": "trumpdisasterprez",
+        "body": "$TSLA  \nAlso under Fatty your kids will inherit TRILLIONS of dollars of new debt!  That&#39;s like  $54,000 per child eligible for a Trump account! \nWell someone has to pay Elon&#39;s taxes.....eventually! \n \nSO MUCH WINNING! \n \nGross federal debt sat near $36.21–$36.22 trillion right before the sec",
+        "created_at": "2026-12-13T03:11:50Z",
+        "sentiment": ""
+      },
+      {
+        "user": "retard_finder",
+        "body": "$TSLA 420$ in the table",
+        "created_at": "2026-12-13T03:01:17Z",
         "sentiment": "Bullish"
       },
       {
-        "user": "U_UnDaStan",
-        "body": "$TSLA Every rock you look under you just find doom. Why is that? They already lined up your replacement 😂 let that sink in.",
-        "created_at": "2026-12-12T19:16:49Z",
-        "sentiment": ""
-      },
-      {
-        "user": "U_UnDaStan",
-        "body": "$RIVN Let&#39;s make this simple. Can the $UBER partnership be a strategic safety net to capture the total collapse of another Robotaxi Company?  \n\n$TSLA &quot;Asking for a Friend...&quot;",
-        "created_at": "2026-12-12T19:09:57Z",
-        "sentiment": ""
-      },
-      {
-        "user": "Zinged",
-        "body": "$TSLA block this fool! I’m not a huge Musk fan, but this Nazi sh!t has got to end. This Jimbo tool is just another idiot calling Musk a Nazi. I asked if he was an Israeli bot and he responded with the below response followed by instantly blocking me. What a tool.",
-        "created_at": "2026-12-12T19:07:02Z",
-        "sentiment": ""
-      },
-      {
-        "user": "U_UnDaStan",
-        "body": "$TSLA Needs a Black Monday 😂",
-        "created_at": "2026-12-12T19:01:10Z",
-        "sentiment": ""
-      },
-      {
-        "user": "FrankieSmilez",
-        "body": "Buying deep out of the money VIX⁠⁠⁠ 160 calls, which are way above ⁠the historical high of 89, is a ⁠cheap way to bet on extreme vola⁠tility.\n\nOften called an &quot;Armage⁠⁠ddon&quot; trade, those levels sugges⁠t a totally unprecedented market⁠ crash.\n\nThe data points to a ca⁠⁠⁠lendar spread, going ",
-        "created_at": "2026-12-12T18:47:26Z",
-        "sentiment": ""
-      },
-      {
-        "user": "AltEV",
-        "body": "$NIO $TSLA $XPEV  \nEven against another Chinese EV peer like XPeng, NIO’s &quot;Other Sales&quot; narrative collapses. \nIn Q3 2026, XPeng’s &quot;Services and others&quot; accounted for 10.9% of total revenue ($395M), seemingly close to NIO’s 9.3%. But look at the quality of that revenue: \nXPeng ach",
-        "created_at": "2026-12-12T18:41:39Z",
-        "sentiment": ""
-      },
-      {
-        "user": "AltEV",
-        "body": "$NIO $TSLA $XPEV  \nIn Q3 2026, Tesla&#39;s non-automotive revenue reached 26.69% of total sales ($7.49B: 16.42% Services &amp; Other, 10.27% Energy)—nearly triple NIO&#39;s 9.3%. While NIO&#39;s share shrank from 11.4%–12.1%, Tesla&#39;s climbed from ~21% in 2024, directly offsetting slower auto sal",
-        "created_at": "2026-12-12T18:39:24Z",
+        "user": "giocatore",
+        "body": "$BTC.X $NVDA $SPY $TSLA You know, all those asians are commies. Think it’s a coincidence they take up most of university seats in STEM? They even stole 40% of the tech jobs in America! Send them back. \n\nEducate America \nTrain America\nHire America\n\n💥MAGA💥",
+        "created_at": "2026-12-13T02:43:32Z",
         "sentiment": ""
       }
     ],
     "AAPL": [
       {
-        "user": "SonGoku",
-        "body": "$SPY \n\nThe $AAPL iPhone is the most addictive product that was made in the last 20+ years. Nothing comes close to a product as addictive as the iPhone.",
-        "created_at": "2026-12-12T19:53:15Z",
+        "user": "BiHiCellLo",
+        "body": "$QQQ $SPY $NVDA $AAPL MSFT TSLA SPCX AMZN GOOGLA META  \n  \n2 DTE&#39;s  \n \n🙃",
+        "created_at": "2026-12-13T06:40:07Z",
         "sentiment": ""
       },
       {
-        "user": "TyDe",
-        "body": "$AAPL $315 Monday on the duo recall news",
-        "created_at": "2026-12-12T18:33:47Z",
+        "user": "ChartBozz",
+        "body": "$AAPL is losing momentum and breaking down. 👀 \n \nNot investment advice.",
+        "created_at": "2026-12-13T05:00:40Z",
+        "sentiment": "Bearish"
+      },
+      {
+        "user": "prstrader",
+        "body": "$AAL $AAPL The United States is preparing a military operation to overthrow the government in Cuba – The Atlantic.\n\nThe plan for the operation has already been developed and is awaiting final approval from Trump and Marco Rubio. According to the publication, the military operation could be carried o",
+        "created_at": "2026-12-13T04:17:16Z",
         "sentiment": ""
       },
       {
         "user": "HankHedgeHogFund",
-        "body": "$AAPL board is just full of fools trying to convince greater fools that a PE of 40 is a safe haven",
-        "created_at": "2026-12-12T18:23:27Z",
+        "body": "$SPY rebalnce this Friday...bearish for $AAPL",
+        "created_at": "2026-12-12T23:50:15Z",
         "sentiment": ""
       },
       {
-        "user": "CNGLLC",
-        "body": "$NVDA Once the dust settles, and this correction is over with, I should hope we can get back to all time highs as fast as it all came down !!!! \n \n$MU $SOXL $AAPL $BA",
-        "created_at": "2026-12-12T18:08:15Z",
-        "sentiment": "Bullish"
-      },
-      {
-        "user": "JustDoItGainz",
-        "body": "$GOOG --- Saying not to buy this company because search revenue is in decline is first of all a flat out lie. It grew 10% on the year.\n\n--- Second, it&#39;s like saying you shouldn&#39;t have bought $AAPL when iPod sales started declining. Google cloud is the driver now amongst other things, with it",
-        "created_at": "2026-12-12T17:53:26Z",
-        "sentiment": "Bullish"
-      },
-      {
-        "user": "marcooooosss",
-        "body": "$AAPL A highe P/E alone doesn’t necessitate a massive drop in stock prices. \n\nThe reason behind $AAPL’s P/E is the stability of the company. People are looking for a ‘safe’ company to invest in, one that doesn’t come with the risk of AI and one that is a household name. Apple has stable growth, trus",
-        "created_at": "2026-12-12T16:53:39Z",
-        "sentiment": "Bullish"
-      },
-      {
-        "user": "Kevinator",
-        "body": "$NVDA never underestimate the biggest buyback in history. This happened for $AAPL before, guess what bears lost.",
-        "created_at": "2026-12-12T16:37:48Z",
-        "sentiment": "Bullish"
-      },
-      {
-        "user": "SquawkAlley",
-        "body": "$AAPL $WMT $AVGO $JPM $NVDA BULLISH CWEB Business Daily: Saturday, Dec 12, 2026 — Oil Drop Lifts Tech, Fed Signals More Hikes, Broadcom Surges.   \nhttps://podcasts.apple.com/us/podcast/cweb-business-daily-friday-december-11-2026-tech-rout-deepens-nvidia-slumps-bitcoin-falls/id6846095860",
-        "created_at": "2026-12-12T16:36:05Z",
-        "sentiment": "Bullish"
-      },
-      {
-        "user": "bobby1979",
-        "body": "$AAPL take the gains now, burry wins in the summer:  120 bucks",
-        "created_at": "2026-12-12T16:22:19Z",
+        "user": "shirtburglar",
+        "body": "$NVDA $MU $SOXL $AAPL $BA  \nThat would be nice, but we probably wont see ATH until  the disease is removed from the Whitehouse.",
+        "created_at": "2026-12-12T22:37:07Z",
         "sentiment": "Bearish"
       },
       {
-        "user": "CNGLLC",
-        "body": "$NVDA $MU $SOXL $AAPL $BA  \n \nAny chance we can just keep going up now next week... \n \nWhere&#39;s santa ?",
-        "created_at": "2026-12-12T15:46:02Z",
+        "user": "RoniToni",
+        "body": "$AMD $AAPL $SPY $TSLA $NVDA Screenshot from &quot;Big Short&quot; film: the consequences of real estate crisis.  \nThe consequences from Artificial Imitation(AI) will be much bigger. This is not funny.",
+        "created_at": "2026-12-12T22:36:00Z",
+        "sentiment": ""
+      },
+      {
+        "user": "JohnnyUtah01",
+        "body": "$AAPL Want to see something funny ? Look at the monthly chart lol . Long way down",
+        "created_at": "2026-12-12T22:35:34Z",
+        "sentiment": ""
+      },
+      {
+        "user": "OptionsPlayers",
+        "body": "@viggizags lol. You are new to this game\nResearch $AAPL on your apple iPhone you are using and then ask your parents why they didn’t go to college or teach you to be astute",
+        "created_at": "2026-12-12T21:39:52Z",
+        "sentiment": ""
+      },
+      {
+        "user": "skcots_13",
+        "body": "$AAPL Big lines at my local Apple Store today!",
+        "created_at": "2026-12-12T20:55:28Z",
         "sentiment": "Bullish"
+      },
+      {
+        "user": "ElliottwaveForecast",
+        "body": "$AAPL: a $499 iPhone—or an investment worth $48,000? Now we’re watching for potentially higher prices ahead. 👀 \nhttps://elliottwave-forecast.com/stock-market/iphone-vs-apple-stock/ \n \nThe article puts Apple’s long-term growth into perspective. See why our outlook still favors more upside. \n \nTrade t",
+        "created_at": "2026-12-12T20:25:08Z",
+        "sentiment": ""
       }
     ],
     "AMD": [
       {
-        "user": "Luxorus",
-        "body": "$AMD $INTC $NVDA $SPCX  well we know what this means it’s going to fly up this week.",
-        "created_at": "2026-12-12T19:27:58Z",
+        "user": "Slapi",
+        "body": "$AMD $NVDA Is life imitating art? 2017, if you know...",
+        "created_at": "2026-12-13T07:50:46Z",
         "sentiment": ""
       },
       {
-        "user": "KryptonResearch14",
-        "body": "As always, your must read for the weekend.  \n \nToday’s Krypton Markets piece dives into the FOMC decision, tightening credit markets, and a new leader at the frontier of AI.  \n \nAs always, free to read: https://kryptonresearch.substack.com/p/krypton-markets-121226 \n \n$ANT $AVGO $AMD $SMH $SOXL",
-        "created_at": "2026-12-12T18:48:09Z",
+        "user": "LaurenM21",
+        "body": "$NVDA $MU $SKHY $AMD it is hard for those who bought the peak of the cycle to realize their losses. But that&#39;s the stock market!",
+        "created_at": "2026-12-13T06:46:19Z",
         "sentiment": ""
       },
       {
-        "user": "TSLA_fundamentals",
-        "body": "$AMD maybe we can have a Christmas miracle and go 500+ by eom?",
-        "created_at": "2026-12-12T18:21:21Z",
+        "user": "Sieppo",
+        "body": "$COHR Is a very profitable leader in a business that Morgan Stanley sees huge growth in the coming years. The business is one of the main AI bottlenecks. The US is preparing to ban Chinese optic competition and IMO will do it in the near future. The company is buying back stock since it sees the hug",
+        "created_at": "2026-12-13T06:40:04Z",
         "sentiment": "Bullish"
       },
       {
-        "user": "techni1985",
-        "body": "$AMD AMD acquired Robotec.ai, a Warsaw-based robotics and autonomous systems simulation developer, announcing the deal in early December 2026. Terms of the acquisition were not disclosed.\n\nWhat Robotec.ai Does\n\n• Simulation &amp; Digital Twins: Connects open-source and commercial tools for physics-b",
-        "created_at": "2026-12-12T18:02:23Z",
+        "user": "Flickted",
+        "body": "$NVDA $AMD $MU $SKHY $AVGO  \n \nHyperliquid \n \nMidnight EST \n \n~",
+        "created_at": "2026-12-13T05:36:32Z",
         "sentiment": "Bullish"
       },
       {
-        "user": "techni1985",
-        "body": "$AMD AMD today announced it has acquired Robotec.ai, a leader in end-to-end robotics simulation technology, expanding its physical AI capabilities and accelerating the development and deployment of robotics and autonomous systems on AMD hardware.\n\nAs AI moves into the physical world, developing reli",
-        "created_at": "2026-12-12T17:56:12Z",
+        "user": "LaurenM21",
+        "body": "$NVDA $INTC $AMD America can&#39;t rely on Chineses to lead our advanced chip companies! We have great talents. They are too prone to CCP influence from their heritage!",
+        "created_at": "2026-12-13T03:12:39Z",
+        "sentiment": ""
+      },
+      {
+        "user": "Mega99",
+        "body": "$AMD I don’t care short term this is 2000 dollars stock in 2028  ! Run the numbers. EPS 30-50 dollars  acceleration growth ahead",
+        "created_at": "2026-12-13T02:24:24Z",
         "sentiment": "Bullish"
       },
       {
-        "user": "Aigner_Andreas",
-        "body": "NVDA trades at 13.95× earnings. AMD trades at 89.55×. \n \nSame AI-GPU fight. \n \nNVDA: P/E 54% below its supply-chain median, systemic risk #1. \nAMD: z +1.89 (expensive), systemic risk 0.062. \n \nThe riskiest node is cheap. The expensive one is barely connected. \n \n$NVDA $AMD",
-        "created_at": "2026-12-12T16:50:53Z",
-        "sentiment": ""
-      },
-      {
-        "user": "Techdamentals",
-        "body": "$AMD changed fair value zone on Dec 4. Undervalued, fair value or overvalued: which one to which? 👇 \nhttps://techdamentals.com/v7/AMD/st?ref=st \nEducational, not advice.",
-        "created_at": "2026-12-12T15:12:26Z",
-        "sentiment": ""
-      },
-      {
-        "user": "AdamBrennan2",
-        "body": "united microelectronics $UMC makes chips for other companies, and management sounds a lot more upbeat than in the quarters before \n \numc is a contract chip maker, so the earnings release is where you see how its customers are doing. the tone has been getting warmer for several releases in a row \n \nf",
-        "created_at": "2026-12-12T14:38:44Z",
-        "sentiment": ""
-      },
-      {
-        "user": "Floridaorange",
-        "body": "$AMD 🎄🎄🎄",
-        "created_at": "2026-12-12T14:30:23Z",
+        "user": "Gekkogordy",
+        "body": "$AMD yup",
+        "created_at": "2026-12-13T02:17:06Z",
         "sentiment": "Bullish"
       },
       {
-        "user": "Floridaorange",
-        "body": "$AMD bigly!",
-        "created_at": "2026-12-12T14:29:23Z",
+        "user": "iluvetfs",
+        "body": "$AMD Amazing that one Chinese snatch can crash the US stock market.",
+        "created_at": "2026-12-13T02:15:40Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "epstok6789",
+        "body": "$AMD Fed said you guys make too much money on AI stocks, and go spend like nut. Let me hike the rate and create negative wealth effect to cool down the economy. \n\nhttps://fortune.com/2026/12/12/fed-rate-hikes-stock-market-selloff-ai-consumer-spending-inflation-target-cuts/",
+        "created_at": "2026-12-13T01:39:08Z",
+        "sentiment": ""
+      },
+      {
+        "user": "CrescentTrader",
+        "body": "$NVDA We need to WIN as a NATION! We NEED $NVDA!!!! $ANT $SPCX $AMD $PLTR",
+        "created_at": "2026-12-12T23:56:16Z",
         "sentiment": "Bullish"
       }
     ],
     "TSM": [
+      {
+        "user": "MoneyManNow",
+        "body": "$SPCX $TSM $SSNLF https://x.com/kalshi/status/2131735832935448676?a=YcNOrwQ84oIvnl6wB_I&amp;s=46",
+        "created_at": "2026-12-12T20:23:31Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Anthonyp165",
+        "body": "$TSM Analysts expect TSMC’s sales to rise by about 63% in the fourth quarter of 2026, which runs from October through December, Bloomberg reported. October and November both grew close to that rate, so the company needs only a slightly stronger December to meet the forecast. \n \nTSMC’s management als",
+        "created_at": "2026-12-12T20:17:42Z",
+        "sentiment": ""
+      },
       {
         "user": "Aigner_Andreas",
         "body": "Nobody prices the scenario that costs the most. \n \nNVDA supply-chain graph: 37 cos, 65 edges, 11 shocks. \n \nTaiwan blockade: $308.9B at risk, p=5%, EV $15.4B \nCoWoS packaging bottleneck: $156.0B, p=30%, EV $46.8B \n \n3× the blockade. A packaging line, not a missile. \n \n$NVDA $TSM $ASML",
@@ -297,83 +309,119 @@
         "body": "Semiconductor stocks could be among the biggest beneficiaries of a broader market recovery if the U.S.-Iran conflict is nearing an end, according to KC Rajkumar of Lynx Equity Strategies. In a recent note, the analyst said developments involving Israel, the U.S. and Iran suggest a renewed large-scal",
         "created_at": "2026-12-11T20:57:00Z",
         "sentiment": ""
-      },
-      {
-        "user": "ReversalRuler",
-        "body": "KALA is SQUEEZE REVERSING!!!  \n \n$VOO $AMD $META $TSM $NBIS S",
-        "created_at": "2026-12-11T20:47:53Z",
-        "sentiment": "Bullish"
-      },
-      {
-        "user": "MilkingAlgosEveryMonday",
-        "body": "$WMT  $HOOD  $BABA  $TSM  put this date on your calendar 1-1-2027 fervo working on new technology don&#39;t miss it!",
-        "created_at": "2026-12-11T20:44:39Z",
-        "sentiment": "Bullish"
       }
     ],
     "MSFT": [
       {
-        "user": "deltax10",
-        "body": "$MSFT \nMicrosoft 365 down - update 👇🏻\n\nhttps://x.com/SKYSQUAWK/status/2131772832589774896?a=5oKmT6X8G9QM4wcNuo0&amp;s=19",
-        "created_at": "2026-12-12T19:25:42Z",
+        "user": "23bobsmith23",
+        "body": "$GOOGL $META $AMZN $NVDA $MSFT buy.",
+        "created_at": "2026-12-13T04:43:29Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "UmbraGrove",
+        "body": "$MSFT \n\nDon&#39;t believe in the Ai hype.",
+        "created_at": "2026-12-13T04:01:42Z",
+        "sentiment": ""
+      },
+      {
+        "user": "whiteboytrippin",
+        "body": "$MSFT trash",
+        "created_at": "2026-12-13T03:17:03Z",
         "sentiment": "Bearish"
       },
       {
-        "user": "George_V2",
-        "body": "$QCOM $MSFT  QCOM’s silent AI moat: Cloud-grade IQ at $0 token cost. 💻⚡Data across 17 models proves you don’t need a massive cloud API bill for everyday intelligence: 🚀 \n1. Cloud Parity on Edge: At base settings, Qwen4 35B A3B scores within 3 points of OpenAI’s GPT-6 Luna and matches Google’s Gemini",
-        "created_at": "2026-12-12T18:24:46Z",
-        "sentiment": "Bullish"
-      },
-      {
-        "user": "TheGOATofTrading",
-        "body": "$MSFT $QQQ $SPY $META $GOOG Folks we’re close to the short term bottom.  My indicator which is the level of optimism in the Yiutube “expert” community is at a low I have not seen.  We’re almost there.  Nic bounce is imminent",
-        "created_at": "2026-12-12T18:24:39Z",
-        "sentiment": ""
-      },
-      {
-        "user": "DUUUUVAL_Dipbuyer78",
-        "body": "$NOW $SNOW $ORCL $MSFT \nThe market is focused on what AI might do to software. I’m looking at what ServiceNow can help companies do with AI.\n\nIn plain English, ServiceNow helps big companies get work done across departments. Say a new employee starts Monday. HR needs to finish the paperwork, IT need",
-        "created_at": "2026-12-12T17:56:42Z",
-        "sentiment": "Bullish"
-      },
-      {
-        "user": "KornieAwareness7",
-        "body": "$MSFT uh oh again",
-        "created_at": "2026-12-12T17:50:00Z",
-        "sentiment": ""
-      },
-      {
-        "user": "Lucid100plus",
-        "body": "$MSFT \n$335",
-        "created_at": "2026-12-12T17:23:30Z",
+        "user": "victorgn",
+        "body": "$MSFT the woes don’t end here\nhttps://timesofindia.indiatimes.com/technology/tech-news/microsoft-says-it-is-investigating-sign-in-errors-affecting-some-microsoft-365-users/articleshow/136685087.cms\nPoorly written code with few security barricades",
+        "created_at": "2026-12-13T03:11:40Z",
         "sentiment": "Bearish"
       },
       {
-        "user": "AStrokeOfLuck",
-        "body": "$SPY $MSFT",
-        "created_at": "2026-12-12T17:18:41Z",
-        "sentiment": ""
-      },
-      {
-        "user": "junekatzclinic",
-        "body": "$MSFT learning question: when people connect Fed cuts to Azure, are they talking about customer budgets, the valuation multiple, or both? those seem like separate effects",
-        "created_at": "2026-12-12T16:48:46Z",
-        "sentiment": ""
-      },
-      {
-        "user": "BullseyeGains",
-        "body": "Up about 57% vs. SPY in nearly 7 weeks, and we&#39;re now all cash. Big tech was a big part of our swing trades. We traded $META $GOOGL $AMZN $MSFT, and $QQQ tracks all four. Different businesses, but they all spend on the same AI buildout. Seeing how those names move together is what we built into ",
-        "created_at": "2026-12-12T16:07:08Z",
+        "user": "calmwater2000",
+        "body": "$NVDA $NVDA Once the dust settles, it will be back above $180 early next year. If we see a flood of bearish posts here, it&#39;s likely a sign that shorts are working hard to cover their positions at these rock-bottom prices. We&#39;ve seen similar scenarios play out with $META, $GOOG, $AMZN, and $M",
+        "created_at": "2026-12-13T02:28:01Z",
         "sentiment": "Bullish"
       },
       {
-        "user": "SharksOfWallStreet",
-        "body": "The Pause That Wasn&#39;t. OpenAI paused Astra training, held its biggest run, still had work paused Dec 10 — then launched GPT-6.3 Astra Dec 11. Anthropic actually slowed down. Talk is cheap when the race is on. $MSFT $GOOGL #AI",
-        "created_at": "2026-12-12T14:45:30Z",
+        "user": "Yu8",
+        "body": "$SLNH $aplD $msfT https://x.com/perspez/status/2131886542998368567?s=19",
+        "created_at": "2026-12-12T23:28:38Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Yu8",
+        "body": "$SLNH $MSFT  https://x.com/grok/status/2131889904934068347?s=19",
+        "created_at": "2026-12-12T23:23:12Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "CUPandHANDLE_CHARTS",
+        "body": "$SPY ~ I must say, i am certainly not a fan of “Meet Kevin” as we have different views on the stock market &amp; crypto but to be fair his Youtube “Thumbnail” game is getting better every week especially with the implosion of Nvidia AI (Uncle Jensen “Central Bank Of AI” and the entire AI “NeoCloud” ",
+        "created_at": "2026-12-12T22:51:49Z",
+        "sentiment": ""
+      },
+      {
+        "user": "VCX500",
+        "body": "$AMZN $MSFT $NVDA $ORCL $SPY",
+        "created_at": "2026-12-12T22:48:05Z",
+        "sentiment": ""
+      },
+      {
+        "user": "TheCapitalGhost",
+        "body": "$AMZN $GOOGL $GPUS $MSFT Major corporations develop multiple revenue streams. Why should GPUS be viewed differently simply because of its size?\n\nDigital Power Corporation has operated since 1969, serving military and government customers. Expanding into drone technology is an extension of its existi",
+        "created_at": "2026-12-12T22:27:57Z",
         "sentiment": ""
       }
     ],
     "GOOG": [
+      {
+        "user": "Hello_AI",
+        "body": "$LITE , $GOOG , $NVDA  - long positions down more than 10 % in last week.",
+        "created_at": "2026-12-13T03:04:12Z",
+        "sentiment": ""
+      },
+      {
+        "user": "calmwater2000",
+        "body": "$NVDA $NVDA Once the dust settles, it will be back above $180 early next year. If we see a flood of bearish posts here, it&#39;s likely a sign that shorts are working hard to cover their positions at these rock-bottom prices. We&#39;ve seen similar scenarios play out with $META, $GOOG, $AMZN, and $M",
+        "created_at": "2026-12-13T02:28:01Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Mindsetmike",
+        "body": "NASDAQ : $XLAB – Behind the AI Boom: Is Exascale Labs Positioned for a Breakout in 2027? $GOOG $AI $META  https://stocksinvestorsparks.blogspot.com/2026/12/nasdaq-xlab-behind-ai-boom-is-exascale.html",
+        "created_at": "2026-12-13T01:30:59Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Jj0320011",
+        "body": "$GOOG",
+        "created_at": "2026-12-13T00:46:13Z",
+        "sentiment": ""
+      },
+      {
+        "user": "BullseyeGains",
+        "body": "$GOOG The last time Alphabet sat on this level was March. It went from 272 to 404 in about two months. Now it&#39;s back around the same 50% retracement of the whole run from the April 2025 low, down over 34% from the high. Everyone&#39;s scared of it right now, and that&#39;s usually when you want ",
+        "created_at": "2026-12-13T00:20:11Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Bullitt2020",
+        "body": "$GOOG \n\nlots missing the real point, goog is the leading quantum computing besides IBM , that’s the next big thing",
+        "created_at": "2026-12-12T23:08:15Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "the_calm_one",
+        "body": "$META $MSFT $GOOGL $GOOG",
+        "created_at": "2026-12-12T21:06:51Z",
+        "sentiment": "Bearish"
+      },
+      {
+        "user": "Jack90",
+        "body": "No one has quantum computer\n\n$IBM $GOOG running few experiments for quantum computing development,at extremely low temperatures\n\nImpossible to adopt,it’s not for consumer electronics for next 20-30 years\n\nQuantum fermions or bosons,not free in supermarkets to scare all\n\n$QQQ $SPY Overreacting with $",
+        "created_at": "2026-12-12T21:06:42Z",
+        "sentiment": ""
+      },
       {
         "user": "GTA_Terminal",
         "body": "The week of Dec 14 opens with $GOOG options pricing roughly 4.6% of movement by the Dec 18 expiration. Relative to the market, the move priced in is 1.8 times the 2.5% priced for the S&amp;P 500 fund. The last close was $265 on Friday, Dec 11, after a 6.0 percent move down over the week. Friday&#39;",
@@ -385,115 +433,67 @@
         "body": "$MSFT $QQQ $SPY $META $GOOG Folks we’re close to the short term bottom.  My indicator which is the level of optimism in the Yiutube “expert” community is at a low I have not seen.  We’re almost there.  Nic bounce is imminent",
         "created_at": "2026-12-12T18:24:39Z",
         "sentiment": ""
-      },
-      {
-        "user": "focafoca99",
-        "body": "$GOOG encourages investors to join a securities class action filed against Alphabet. https://www.rapidticker.com/news/goog-rosen-leading-trial-attorneys-encourages-0924c2",
-        "created_at": "2026-12-12T18:10:32Z",
-        "sentiment": ""
-      },
-      {
-        "user": "JustDoItGainz",
-        "body": "$GOOG --- Saying not to buy this company because search revenue is in decline is first of all a flat out lie. It grew 10% on the year.\n\n--- Second, it&#39;s like saying you shouldn&#39;t have bought $AAPL when iPod sales started declining. Google cloud is the driver now amongst other things, with it",
-        "created_at": "2026-12-12T17:53:26Z",
-        "sentiment": "Bullish"
-      },
-      {
-        "user": "PHKC",
-        "body": "$GOOG $GOOGL We will revisit the post by the end of Feb 2027. Give it some time my friend!",
-        "created_at": "2026-12-12T17:22:55Z",
-        "sentiment": ""
-      },
-      {
-        "user": "Str8ahed",
-        "body": "$GOOG \n🔍 GOOG-This tech giant is a coiled spring just waiting to explode for a massive run-up! 💥 It’s been stuck in a long downtrending channel since May, and when it finally snaps out of it, look out above! 📈🚀",
-        "created_at": "2026-12-12T17:13:27Z",
-        "sentiment": "Bullish"
-      },
-      {
-        "user": "1nceagain",
-        "body": "$GOOG silly bears",
-        "created_at": "2026-12-12T17:13:08Z",
-        "sentiment": "Bullish"
-      },
-      {
-        "user": "flychicken1991",
-        "body": "$GOOG Reddit heat: top 3 ticker in NewsImpact&#39;s Reddit scan over the past 2 days (rank #2). Mentions: 7; trend score: 53.9. Research only, not financial advice. https://nimpact.tech/newsimpact/ticker/GOOG?utm_source=stocktwits&amp;utm_medium=reddit_heat",
-        "created_at": "2026-12-12T17:12:14Z",
-        "sentiment": ""
-      },
-      {
-        "user": "MargarineTrader",
-        "body": "$GOOG $GOOGL it’s always cute watching people pretend they know what they’re talking about",
-        "created_at": "2026-12-12T16:55:46Z",
-        "sentiment": ""
-      },
-      {
-        "user": "MountCapital",
-        "body": "$GOOG decline of search is structural not temporary. \n$200 by year end",
-        "created_at": "2026-12-12T16:50:35Z",
-        "sentiment": "Bearish"
       }
     ],
     "META": [
       {
-        "user": "TradeWithInsight",
-        "body": "$NFLX $PYPL $META $SHOP Name the ticker from the chart. A, B, C or D? Answer tomorrow morning.",
-        "created_at": "2026-12-12T19:53:22Z",
-        "sentiment": ""
-      },
-      {
-        "user": "George_V2",
-        "body": "$QCOM $MSCI Fraud Street pigs are still pricing  Qualcomm like a mature handset play while its AI data center &amp; non-handset engines ramp up fast. 🐂🚀 \n1. AI Data Center Push (Low-Power Inference) \nQualcomm is targeting low-power, memory-intensive AI inference with the Dragonfly suite, custom hype",
-        "created_at": "2026-12-12T19:12:00Z",
+        "user": "econometrics101",
+        "body": "$META .",
+        "created_at": "2026-12-13T07:45:23Z",
         "sentiment": "Bullish"
       },
       {
-        "user": "Bucephalus",
-        "body": "$META \nhttps://x.com/jonathanturley/status/2131805630352523311?s=42",
-        "created_at": "2026-12-12T18:45:16Z",
+        "user": "PhoTime",
+        "body": "Market Recap Dec 11\n\nSorry for the late recap, everyone.\n\nOvernight, the AI selloff spread to Asia as Korea &amp; Taiwan fell about 5% &amp; Japan about 3%, while Nasdaq futures dropped as much as 1.2%.\n\nDuring pre-market hours, futures recovered to flat as oil sank about 5%. Costco barely moved aft",
+        "created_at": "2026-12-13T06:07:54Z",
         "sentiment": ""
       },
       {
-        "user": "TheGOATofTrading",
-        "body": "$MSFT $QQQ $SPY $META $GOOG Folks we’re close to the short term bottom.  My indicator which is the level of optimism in the Yiutube “expert” community is at a low I have not seen.  We’re almost there.  Nic bounce is imminent",
-        "created_at": "2026-12-12T18:24:39Z",
+        "user": "_KRAT0S_",
+        "body": "$META $SPY $QQQ \nNeat idea!\n\nMeta is experimenting with exactly that through IRL (In Real Life), a new app designed to help people discover local concerts, markets, festivals and community events, see what friends are interested in, and make plans to attend together.\n\nIt shows the shift from content",
+        "created_at": "2026-12-13T05:11:08Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "23bobsmith23",
+        "body": "$GOOGL $META $AMZN $NVDA $MSFT buy.",
+        "created_at": "2026-12-13T04:43:29Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Andres_trader",
+        "body": "$META I have a feeling they will PR about their chip on Monday and atock moons 7-11% reaching the $730-$750 wall.",
+        "created_at": "2026-12-13T04:14:27Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "_MANDALORIAN_",
+        "body": "$META im slowly starting to form an opinion about initiating a long term heavy short position in META.\n\nThe numbers dont make sense and Zuck seems to have found a way to cook the books so well that the street is mesmerised and auditors speechless.\n\nI dont know if he is laundering drug money or whate",
+        "created_at": "2026-12-13T03:07:39Z",
         "sentiment": ""
       },
       {
-        "user": "Bucephalus",
-        "body": "$META \nhttps://x.com/pleg66/status/2131514957367816194/video/1?s=42",
-        "created_at": "2026-12-12T18:21:34Z",
+        "user": "calmwater2000",
+        "body": "$NVDA $NVDA Once the dust settles, it will be back above $180 early next year. If we see a flood of bearish posts here, it&#39;s likely a sign that shorts are working hard to cover their positions at these rock-bottom prices. We&#39;ve seen similar scenarios play out with $META, $GOOG, $AMZN, and $M",
+        "created_at": "2026-12-13T02:28:01Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Mindsetmike",
+        "body": "NASDAQ : $XLAB – Behind the AI Boom: Is Exascale Labs Positioned for a Breakout in 2027? $GOOG $AI $META  https://stocksinvestorsparks.blogspot.com/2026/12/nasdaq-xlab-behind-ai-boom-is-exascale.html",
+        "created_at": "2026-12-13T01:30:59Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "ValenciaInv",
+        "body": "@TradeWithInsight $META That&#39;s the Nov. 2022 Low.",
+        "created_at": "2026-12-13T01:01:42Z",
         "sentiment": ""
       },
       {
-        "user": "theoptionsplug",
-        "body": "$META is now trading in the upper support area, but can $700 be broken before the end of the year?! \n \nIf yes, $800 is a HUGE POSSIBILITY in the New Year!",
-        "created_at": "2026-12-12T18:18:28Z",
-        "sentiment": ""
-      },
-      {
-        "user": "Ep1219",
-        "body": "$META is it Monday yet?🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀🚀MUSE",
-        "created_at": "2026-12-12T18:09:31Z",
-        "sentiment": ""
-      },
-      {
-        "user": "Scooby_Stacks",
-        "body": "$META so obviously going to fill that $405 gap next year, you bulls are morons to think it’s going to breakout lol",
-        "created_at": "2026-12-12T17:59:40Z",
-        "sentiment": "Bearish"
-      },
-      {
-        "user": "FlaMeZ907",
-        "body": "$BTC.X Then after they made me sell all my crypto at the low on Thursday night, the doomsday programmable money videos suddenly vanished from my instagram feed. After spamming me all month long on insta about the SolarCastArchive and BennetReloaded and the Propaganda Codex all of a sudden they&#39;r",
-        "created_at": "2026-12-12T17:33:48Z",
-        "sentiment": "Bearish"
-      },
-      {
-        "user": "GTA_Terminal",
-        "body": "Elizabeth Warren provides &quot;roadmap&quot; for AI Regulation...  https://www.youtube.com/watch?v=XH2VYe8ZPrg \n \n$SPY  $QQQ $NVDA $META $ANT",
-        "created_at": "2026-12-12T17:23:29Z",
+        "user": "GordonGekko888",
+        "body": "$SPCX $NVDA $NBIS $GOOGL $META And we are still only in 2026. I knew all this dystopia sh*t was coming, and have been posting about it here on ST since Q1 2024, but I did not think it would start until 2027. Fun times ahead.. \nhttps://x.com/saso_capital/status/2131826185772695563",
+        "created_at": "2026-12-13T00:11:21Z",
         "sentiment": ""
       }
     ]
