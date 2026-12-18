@@ -1,4 +1,501 @@
 {
-  "ts": "2026-12-17 20:58:13",
-  "tickers": {}
+  "ts": "2026-12-18 00:22:01",
+  "tickers": {
+    "NVDA": [
+      {
+        "user": "Mjcwo",
+        "body": "$BB deserves + 20% ON those earnings…ticking time bomb here.\n$NVDA $PLTR",
+        "created_at": "2026-12-18T00:20:14Z",
+        "sentiment": ""
+      },
+      {
+        "user": "CapitalHeights",
+        "body": "$NVDA $SPY $BTC.X $ETH.X",
+        "created_at": "2026-12-18T00:20:14Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "WereNotinKansasAnymore",
+        "body": "$NVDA Hey did anyone get Thinkorswim desktop to work today?",
+        "created_at": "2026-12-18T00:19:42Z",
+        "sentiment": ""
+      },
+      {
+        "user": "chuckyp",
+        "body": "$QQQ $NVDA $ANT  \n \n“At 51 times trailing revenues, to give you a 10-year payback, I have to pay you 510% of revenues every single year for 10 straight years in dividends. Or, at 33 times forward revenues, I have to pay you 100% of revenues for 33 straight years. \n \nThat assumes I can get that by my",
+        "created_at": "2026-12-18T00:19:19Z",
+        "sentiment": ""
+      },
+      {
+        "user": "Getmoney305",
+        "body": "$NVDA $QQQ $SPX.X $SPY $TQQQ buy puts that expire till next year February and you will be great",
+        "created_at": "2026-12-18T00:19:07Z",
+        "sentiment": ""
+      },
+      {
+        "user": "John_Pal",
+        "body": "$QQQ  $SPY $NVDA any experts here on options? Tomorrow i heard triple witching day. Does it mean there will be wild swing in either direction? Whats the historical trend in Dec triple witching?",
+        "created_at": "2026-12-18T00:19:01Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Stockmon",
+        "body": "$NVDA futures are red and so far this is holding..  I like it \n.",
+        "created_at": "2026-12-18T00:18:59Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Masonato",
+        "body": "$AAPL $VZ $T $NVDA   👉 $GLW Corning🔥🚀📈🤩",
+        "created_at": "2026-12-18T00:18:47Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "CapitalHeights",
+        "body": "$NVDA",
+        "created_at": "2026-12-18T00:18:29Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Getmoney305",
+        "body": "$SPY $QQQ $NVDA $SPX.X $TQQQ tax loss harvesting is not over …",
+        "created_at": "2026-12-18T00:18:21Z",
+        "sentiment": "Bearish"
+      }
+    ],
+    "TSLA": [
+      {
+        "user": "Teslaratiking",
+        "body": "$SNDK $TSLA  $SPCX  $ANT",
+        "created_at": "2026-12-18T00:20:29Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "ElliottwaveForecast",
+        "body": "🚨 Markets at a turning point? \n \n📉 More downside or 📈 new highs? \n \nJoin our FREE Elliott Wave webinar on 22 December for live analysis of $SPX, Dow, Nikkei, $TSLA, $AMD &amp; more. \n \n⏳ Limited Seats \n \n👇 Secure your spot today! \nhttps://elliottwave-forecast.com/free-stock-market-webinar-crash-or-o",
+        "created_at": "2026-12-18T00:18:13Z",
+        "sentiment": ""
+      },
+      {
+        "user": "godofgamblerr",
+        "body": "$NVDA another 10% tomorrow?\n\n$SPY $TSLA $BTC.X",
+        "created_at": "2026-12-18T00:17:31Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Crackjack",
+        "body": "$TSLA seems it’s not a car company anymore. Ain’t selling enough cars.",
+        "created_at": "2026-12-17T23:51:57Z",
+        "sentiment": ""
+      },
+      {
+        "user": "everevolving011",
+        "body": "$TSLA okay honey lets get a robo taxi for our date since we are in the geofence zones, oh wait it is raining and also snowing and kind of dark outside so robo taxi is a no but but we are going to destroy $UBER anything to do with transportation gtfo",
+        "created_at": "2026-12-17T23:46:20Z",
+        "sentiment": ""
+      },
+      {
+        "user": "StockTech7",
+        "body": "$QQQ $NVDA $TSLA $AMD $USO so calls?",
+        "created_at": "2026-12-17T23:31:33Z",
+        "sentiment": ""
+      },
+      {
+        "user": "NothingToSeeOrHear",
+        "body": "$TSLA $SPCX I’m concerned about the future of Tesla and SpaceX because so much of their market value and investor confidence seems tied to Elon Musk personally.\n\nWhat happens if Musk faces serious investigations or legal challenges related to his role in DOGE, government spending, or Starlink’s invo",
+        "created_at": "2026-12-17T23:28:02Z",
+        "sentiment": "Bearish"
+      },
+      {
+        "user": "vaccigen",
+        "body": "$TSLA oh noooo, won&#39;t be nice.",
+        "created_at": "2026-12-17T23:26:33Z",
+        "sentiment": ""
+      },
+      {
+        "user": "Market_Pulse_Report",
+        "body": "$SPY $DJIA $AMZN $TSLA is $1 Million Retirement a Myth? What do you think? I gave you my perspective in this video! \nhttps://youtu.be/4vRCriI4e-I",
+        "created_at": "2026-12-17T23:25:32Z",
+        "sentiment": ""
+      },
+      {
+        "user": "illianamike",
+        "body": "$TSLA china going ban Tesla ?",
+        "created_at": "2026-12-17T23:17:12Z",
+        "sentiment": "Bearish"
+      }
+    ],
+    "AAPL": [
+      {
+        "user": "Teslaratiking",
+        "body": "$SNDK $META $GOOGL $AAPL $AMZN",
+        "created_at": "2026-12-18T00:21:49Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Masonato",
+        "body": "$AAPL $VZ $T $NVDA   👉 $GLW Corning🔥🚀📈🤩",
+        "created_at": "2026-12-18T00:18:47Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "dostephe",
+        "body": "@eWhispers does anyone that writes this stuff have a shred of critical thinking skills?  Growth is slowing because they are freaking sold out of product. Hence the massive investment in new capacity which won’t meaningfully impact the bottom line until mid 2028. They are sold out next year and more ",
+        "created_at": "2026-12-18T00:18:30Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Mister_Hello",
+        "body": "$MU beat on forecast, stock buy back, and new $AAPL partnership",
+        "created_at": "2026-12-18T00:15:40Z",
+        "sentiment": ""
+      },
+      {
+        "user": "getherbuckt",
+        "body": "$AAPL Carter Worth back on CNBC - sell Apple he says…what a clown the chart master is",
+        "created_at": "2026-12-18T00:14:30Z",
+        "sentiment": ""
+      },
+      {
+        "user": "Georgee23",
+        "body": "$AAPL",
+        "created_at": "2026-12-18T00:11:03Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Mister_Hello",
+        "body": "$MU Capex was already pretty much known, and now they have a new partnership with $AAPL market for some reason really don&#39;t like the beats on earnings for some reason",
+        "created_at": "2026-12-18T00:05:04Z",
+        "sentiment": ""
+      },
+      {
+        "user": "getherbuckt",
+        "body": "$AAPL wait ya see them pumping this tomorrow",
+        "created_at": "2026-12-18T00:01:21Z",
+        "sentiment": ""
+      },
+      {
+        "user": "QuAntPlay101",
+        "body": "$AAPL $AAPL STILL BEARISH — 2 REASONS TO SELL \n \n1. TECHNICAL BREAKDOWN: The $337 bounce failed to establish a trend reversal. Failure to reclaim $331–332, followed by a break of $323–325, puts $320 support in danger. A confirmed break and failed retest could expose $309–310. \n \n2. FUNDAMENTAL PRESS",
+        "created_at": "2026-12-18T00:01:01Z",
+        "sentiment": "Bearish"
+      },
+      {
+        "user": "RothchildBlue",
+        "body": "Nah $MU ain’t ****, $NVDA $AAPL are the most valuable companies in history!",
+        "created_at": "2026-12-17T23:59:12Z",
+        "sentiment": ""
+      }
+    ],
+    "AMD": [
+      {
+        "user": "ElliottwaveForecast",
+        "body": "🚨 Markets at a turning point? \n \n📉 More downside or 📈 new highs? \n \nJoin our FREE Elliott Wave webinar on 22 December for live analysis of $SPX, Dow, Nikkei, $TSLA, $AMD &amp; more. \n \n⏳ Limited Seats \n \n👇 Secure your spot today! \nhttps://elliottwave-forecast.com/free-stock-market-webinar-crash-or-o",
+        "created_at": "2026-12-18T00:18:13Z",
+        "sentiment": ""
+      },
+      {
+        "user": "Bee4ev",
+        "body": "$ANT  Fearful ?  Set a trailing stop. I just hold. This has worked since 1992.  If I has sold $AMD at 20, or $RKLB at 7 , I would have make a monumental mistake. Believe me, the shorts were saying the sky is falling back then too. Time yields huge gains, but do as you choose. Not advising.   $SPCX  ",
+        "created_at": "2026-12-18T00:12:44Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "DougieFreshPicks",
+        "body": "Dow +1,057 📈\nNasdaq +4.1% 📈\n\nThen $MU slammed the brakes after hours 🛑\n\n$NVDA and $AMD both ripped almost 12% while $MU is down about 8% after hours even after a beat 📉\n\n$NKE missed too 🤷🏻‍♂️\n\nLIVE tonight 8PM ET on Stocks N Stuff 🎙️\n\nhttps://www.youtube.com/live/7vh1wdiy04o?is=sEfAa9vc3J2duvE0",
+        "created_at": "2026-12-18T00:10:06Z",
+        "sentiment": ""
+      },
+      {
+        "user": "ShortKing8figs",
+        "body": "$AMD Great job for shorting at $500 bears! 🚨🚨 back down to $400 in a few days🫵",
+        "created_at": "2026-12-18T00:09:12Z",
+        "sentiment": "Bearish"
+      },
+      {
+        "user": "Gekkogordy",
+        "body": "$AMD something to think about . when AMD was trading near $400 last week and on Monday..the stock was underperforming MU on a % basis…then on Tuesday that narrative changed with AMD outperforming MU. MU is down 8% A.H. while AMD is only down 3%…why? Bulls prefer AMD over MU…\n\nSanjay Mehrotra did not",
+        "created_at": "2026-12-18T00:06:25Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Stockadvisor07",
+        "body": "$SOXL $NVDA $AMD $AVGO $MU  \n \n$MU Beats earnings and estimations today despite stock sell off",
+        "created_at": "2026-12-18T00:06:05Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Grasscutter",
+        "body": "$AMD $KORU $MU $NVDA $SOXL $164/share in annualized earnings with a PE of 4.5 and we’re complaining?",
+        "created_at": "2026-12-17T23:58:14Z",
+        "sentiment": ""
+      },
+      {
+        "user": "Coryjamesnewsome86",
+        "body": "$AMD",
+        "created_at": "2026-12-17T23:53:01Z",
+        "sentiment": ""
+      },
+      {
+        "user": "Stockadvisor07",
+        "body": "$MU $NVDA $AMD $SOXL $KORU  \n \n$MU Beats expectation with Great Earnings today despite stock sell off after earnings, see below from official website \n \nFiscal Q1 2027 Highlights \n \nRevenue of $63.61 billion versus $54.23 billion for the prior quarter and $13.64 billion for the same period last year",
+        "created_at": "2026-12-17T23:53:00Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Gekkogordy",
+        "body": "$AMD The stock is extremely stubborn..expecting a bounce ..in order to for this to correct the Elliot Wave Theory points to higher prices before a major correction to $300. The Santa Rally is still in play.  IMHO.",
+        "created_at": "2026-12-17T23:51:54Z",
+        "sentiment": "Bullish"
+      }
+    ],
+    "TSM": [
+      {
+        "user": "JoeB07",
+        "body": "$TSM why is this down $10 in the AH",
+        "created_at": "2026-12-18T00:11:12Z",
+        "sentiment": ""
+      },
+      {
+        "user": "KoolMandate",
+        "body": "$TSM  \n \nUSA&#39;s strategy of shifting away from $TSM reliance will gain popularity from the national focus on chip supply chains.   \n \nEven if it doesn&#39;t materially change the short term financial results,  I predict $TSM is headed lower on sentiment and terminal value expectations alone.",
+        "created_at": "2026-12-18T00:06:33Z",
+        "sentiment": "Bearish"
+      },
+      {
+        "user": "Coach22",
+        "body": "$TSM down because of another company  and their issues.  Smh",
+        "created_at": "2026-12-18T00:02:36Z",
+        "sentiment": ""
+      },
+      {
+        "user": "ycdctx",
+        "body": "$MU $SNDK $INTC $NVDA $TSM  \nits not looking good for tomorrow at this rate, especially since tomorrow is also opex friday. i didnt listen to the MU call, but evidently they screwed it up",
+        "created_at": "2026-12-17T23:40:48Z",
+        "sentiment": ""
+      },
+      {
+        "user": "GTA_Terminal",
+        "body": "Away from the exchanges, $TSM moved 6.0M shares on Wednesday (Dec 16, 9:30 to 4), 0.9x normal and 45.0% of volume (neutral). From 7.9M shares on Dec 10, five-session off-exchange volume has been steady. Among five sessions averaging 5.7M shares, Wednesday was the second-heaviest. \n \nTechnicals: trad",
+        "created_at": "2026-12-17T22:43:49Z",
+        "sentiment": ""
+      },
+      {
+        "user": "regimecard",
+        "body": "$TSM down 2.0% after hours, after a 7.1% gain on the day.\n\nRegime check: Risk-Off. In past Risk-Off markets TSM&#39;s typical 1 month was +5.3%, up 70% of the time.\n\nFlip side: in Mildly Off its typical 1 month was +0.4%, up 52% of the time. http://regimecard.com/stocks/TSM",
+        "created_at": "2026-12-17T21:56:11Z",
+        "sentiment": ""
+      },
+      {
+        "user": "BuySellHoldFinance",
+        "body": "$TSM All gains from today wiped clean.",
+        "created_at": "2026-12-17T21:49:36Z",
+        "sentiment": "Bearish"
+      },
+      {
+        "user": "GTA_Terminal",
+        "body": "$TSM options leaned to calls today (Dec 17): about three-quarters of the $168.9M in premium went that way, on 157,279 contracts (bullish). The shares were at $357 at the close (up 7.1%). The heaviest single trade was 3,631 calls expiring Dec 18, near $2.2M, nearly all new positioning. Figures exclud",
+        "created_at": "2026-12-17T21:42:57Z",
+        "sentiment": ""
+      },
+      {
+        "user": "ycdctx",
+        "body": "$SNDK $MU $INTC $TSM  \nmost chip stocks down AH in sympathy with MU, except NVDA. hope the conference call can reverse this trend",
+        "created_at": "2026-12-17T21:32:18Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "BuySellHoldFinance",
+        "body": "$TSM MU guidance MISS",
+        "created_at": "2026-12-17T21:29:47Z",
+        "sentiment": "Bearish"
+      }
+    ],
+    "MSFT": [
+      {
+        "user": "TheSpiderKing",
+        "body": "How many of your trading losses are the result of poor analysis versus poor trade management and a failure to follow your own rules?\n\nI’m not building a bot that replaces the trader. I’m building software that helps the trader execute their own strategy consistently.\n\nYou determine the entry. The so",
+        "created_at": "2026-12-18T00:01:08Z",
+        "sentiment": ""
+      },
+      {
+        "user": "TheSpiderKing",
+        "body": "I’m not building a bot that replaces the trader. I’m building software that helps the trader execute their own strategy consistently.\n\nYou determine the entry. The software is designed to manage profit targets, partial exits, protective orders, runners and account-level risk based on predefined, cus",
+        "created_at": "2026-12-17T23:50:41Z",
+        "sentiment": ""
+      },
+      {
+        "user": "MasterMindMF",
+        "body": "$GOOGL $META $MSFT",
+        "created_at": "2026-12-17T23:27:28Z",
+        "sentiment": ""
+      },
+      {
+        "user": "ranthor",
+        "body": "$GOOGL only this turd would drop like there is no tomorrow….$META is barelt down, $MSFT is up…completely detached from any upside but leads the losses and becomes the leader on any downside…now tanking w Mu",
+        "created_at": "2026-12-17T23:26:54Z",
+        "sentiment": ""
+      },
+      {
+        "user": "Yu8",
+        "body": "$SLNH $APLD $MSFT  https://x.com/perspez/status/2133704504830808221?s=19",
+        "created_at": "2026-12-17T23:24:30Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "MasterMindMF",
+        "body": "$MSFT $420 post $MU earnings sell off. Market crashes on OPEX",
+        "created_at": "2026-12-17T23:07:09Z",
+        "sentiment": "Bearish"
+      },
+      {
+        "user": "Tonysmu",
+        "body": "$MSFT can I have $450 tomorrow?",
+        "created_at": "2026-12-17T22:51:46Z",
+        "sentiment": ""
+      },
+      {
+        "user": "TradeForLifeKing",
+        "body": "$WIMI interesting move may make $MSFT here let’s see",
+        "created_at": "2026-12-17T22:36:35Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "VeryContent",
+        "body": "$ANT $MSFT $GOOG https://futurism.com/artificial-intelligence/microsoft-ai-head-says-humans-are-frogs-boiling-in-water",
+        "created_at": "2026-12-17T22:35:40Z",
+        "sentiment": ""
+      },
+      {
+        "user": "TalkMarkets",
+        "body": "#Nebius Stock Rises Amid #AI Comeback, But Technicals Show The Crash Is Not Over $NBIS \nAlso Mentions: $IREN $NVDA $AAPL $MSFT https://talkmarkets.com/article/nebius-stock-rises-amid-ai-comeback-but-technicals-show-the-crash-is-not-over",
+        "created_at": "2026-12-17T22:07:19Z",
+        "sentiment": ""
+      }
+    ],
+    "GOOG": [
+      {
+        "user": "Bee4ev",
+        "body": "$ANT  Fearful ?  Set a trailing stop. I just hold. This has worked since 1992.  If I has sold $AMD at 20, or $RKLB at 7 , I would have make a monumental mistake. Believe me, the shorts were saying the sky is falling back then too. Time yields huge gains, but do as you choose. Not advising.   $SPCX  ",
+        "created_at": "2026-12-18T00:12:44Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "NVIDIAISTRASH",
+        "body": "$GOOG there she goes 270 ..260s on deck tmrw we go all the way back down dumb bulls",
+        "created_at": "2026-12-17T23:57:23Z",
+        "sentiment": "Bearish"
+      },
+      {
+        "user": "NVIDIAISTRASH",
+        "body": "$GOOG almost there few more cents",
+        "created_at": "2026-12-17T23:53:37Z",
+        "sentiment": "Bearish"
+      },
+      {
+        "user": "NVIDIAISTRASH",
+        "body": "$GOOG 271 about to fall ....",
+        "created_at": "2026-12-17T23:38:51Z",
+        "sentiment": "Bearish"
+      },
+      {
+        "user": "Steathlysam",
+        "body": "$GOOG sold my calls today! I’ll never hold calls more than a few days after a big pump! I’ll wait to get in again before ER…",
+        "created_at": "2026-12-17T23:29:10Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "NVIDIAISTRASH",
+        "body": "$GOOG opps there&#39;s 271 should of sold this pop hahahah here comes the flush",
+        "created_at": "2026-12-17T23:22:31Z",
+        "sentiment": "Bearish"
+      },
+      {
+        "user": "NVIDIAISTRASH",
+        "body": "$GOOG 272 losers ...271 ....on deck",
+        "created_at": "2026-12-17T23:22:06Z",
+        "sentiment": "Bearish"
+      },
+      {
+        "user": "howardlindzon",
+        "body": "andy jessy doing the podcast circuit  - hes gushing about aws \n \nthanks @TheTranscript  \n \n$AMZN CEO: &quot;We&#39;ve said that we anticipate growing 40% year over year on the revenue side in both &#39;27 and in &#39;28 on what&#39;s currently 100, roughly $185 billion annual revenue run rate..We th",
+        "created_at": "2026-12-17T23:19:07Z",
+        "sentiment": ""
+      },
+      {
+        "user": "NVIDIAISTRASH",
+        "body": "$GOOG 276..75...74...73...say hello to 260s again tmrw",
+        "created_at": "2026-12-17T23:11:13Z",
+        "sentiment": "Bearish"
+      },
+      {
+        "user": "theDurga",
+        "body": "$AMZN $GOOG $ANT",
+        "created_at": "2026-12-17T22:57:20Z",
+        "sentiment": ""
+      }
+    ],
+    "META": [
+      {
+        "user": "Teslaratiking",
+        "body": "$SNDK $META $GOOGL $AAPL $AMZN",
+        "created_at": "2026-12-18T00:21:49Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "TheofficialElonMusk",
+        "body": "SpaceX shares will be distributed a few days before Christmas $SPCX $BTC.X $META",
+        "created_at": "2026-12-18T00:18:14Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "Masonato",
+        "body": "$GLW Q3 2026 Results: Reported on October 27, 2026, with non-GAAP sales rising 19% year-over-year to roughly $5.1 billion and generative AI product sales more than doubling. Optical communications sales rose 44% to $2.38 billion, while enterprise network sales grew 84%. \nSpringboard Expansion: Manag",
+        "created_at": "2026-12-18T00:15:41Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "greatmega",
+        "body": "📈 TODAY’S TRADING RECAP 📈\n\n🔥 RECENT RESULTS\n\n🏆 TOP PERFORMERS\n\n🥇 $SPX 7150C: +1,080% 🚀\n🥈 $SPY 7175C: +500% 🚀\n🥉 $META 700C: +416.13% 🔥\n🏅 $QQQ 654C: +230% 💰\n🏅 $SPY 7190C: +216.67% 🚀\n🏅 $SPY 7200C: +77.78% 🔥\n🏅 $SPY 712P: +70.00% 💰\n🏅 $META 720C: +42.50% 📈\n🏅 $AMD 540C: +40.00% 🔥\n🏅 $SPX 7300C: +33.33% 💰\n🏅 ",
+        "created_at": "2026-12-17T23:51:30Z",
+        "sentiment": ""
+      },
+      {
+        "user": "MasterMindMF",
+        "body": "$GOOGL $META $MSFT",
+        "created_at": "2026-12-17T23:27:28Z",
+        "sentiment": ""
+      },
+      {
+        "user": "ranthor",
+        "body": "$GOOGL only this turd would drop like there is no tomorrow….$META is barelt down, $MSFT is up…completely detached from any upside but leads the losses and becomes the leader on any downside…now tanking w Mu",
+        "created_at": "2026-12-17T23:26:54Z",
+        "sentiment": ""
+      },
+      {
+        "user": "benmagidson",
+        "body": "$META congratulations to zuck on the birth of his first son LEO .. now I know why this went up so much today",
+        "created_at": "2026-12-17T23:09:29Z",
+        "sentiment": "Bullish"
+      },
+      {
+        "user": "fraudstermarketmakers",
+        "body": "$META mu down so will this open at 50 bucks dump tonight without the chop?",
+        "created_at": "2026-12-17T22:55:09Z",
+        "sentiment": ""
+      },
+      {
+        "user": "JohnAnthony_",
+        "body": "$NVDA $AVGO $META $INTC sumbody panican like a mofo ahahahahah LFG",
+        "created_at": "2026-12-17T22:42:59Z",
+        "sentiment": ""
+      },
+      {
+        "user": "greatmega",
+        "body": "📈 TODAY’S TRADING RECAP 📈\n\n🔥 RECENT RESULTS\n\n🏆 TOP PERFORMERS\n\n🥇 $SPX 7150C: +1,080% 🚀\n🥈 $SPY 7175C: +500% 🚀\n🥉 $META 700C: +416.13% 🔥\n🏅 $QQQ 654C: +230% 💰\n🏅 $SPY 7190C: +216.67% 🚀\n🏅 $SPY 7200C: +77.78% 🔥\n🏅 $SPY 712P: +70.00% 💰\n🏅 $META 720C: +42.50% 📈\n🏅 $AMD 540C: +40.00% 🔥\n🏅 $SPX 7300C: +33.33% 💰\n🏅 ",
+        "created_at": "2026-12-17T22:39:06Z",
+        "sentiment": ""
+      }
+    ]
+  }
 }
